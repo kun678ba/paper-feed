@@ -10,6 +10,32 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_third_review(self):
+        from topic_filter import screen
+        for title in [
+            'Adaptive coordination of heterogeneous electrolyzers',
+            'Control algorithm for frequency regulation with battery energy storage',
+            'Scalable interior-point solver for AC optimal power flow',
+            'Optimal siting of urban fast-charging stations',
+            'Optimal power flow dispatching for railway traction power supply',
+            'Thermal power prediction for a PVT collector',
+            'Long-term photovoltaic generation potential in cities',
+            'Urban stormwater runoff estimation with machine learning',
+        ]:
+            self.assertTrue(screen(title), title)
+        for title in [
+            'Joint dispatch of hydropower and heterogeneous electrolyzers',
+            'Frequency regulation market bidding with battery storage',
+            'Interior point solver for chance-constrained AC optimal power flow',
+            'Charging station location and demand response in electricity markets',
+            'Day-ahead PV generation forecasting with bifacial arrays',
+            'Wind power potential and electricity price forecasting',
+            'Reservoir inflow prediction during urban floods',
+            'Multi-stage dispatch of hydro-wind-solar integrated energy systems',
+            'Post-disaster power restoration using virtual power plant bidding',
+        ]:
+            self.assertFalse(screen(title), title)
+
     def test_second_review(self):
         from topic_filter import screen
         for title in [

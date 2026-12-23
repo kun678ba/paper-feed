@@ -4,6 +4,74 @@ import re, html, unicodedata
 def norm(text):
     return re.sub(r'[\W_]+',' ',unicodedata.normalize('NFKC',html.unescape(text)).lower()).strip()
 
+def _adjacent_topic(t):
+    """Exclude the seven peripheral topics from the third review by task."""
+    def has(pattern):
+        return re.search(r'\b(?:' + pattern + r')', t) is not None
+
+    # Keep crossovers with explicit generation, dispatch or trading decisions.
+    if has(r'unit commitment|market clearing|bidding|bid strategy|offering strateg|'
+           r'electricity market|power market|spot market|ancillary service market|'
+           r'energy market|regulation market|market participation|energy trading|'
+           r'electricity trading|electricity price|power price|contract settlement|'
+           r'demand response|reserve dispatch|economic dispatch|power system dispatch|'
+           r'load forecast|demand forecast|renewable power forecast|scenario generation|'
+           r'wind power forecast|solar power forecast|(?:pv|photovoltaic) (?:power |generation )?forecast|'
+           r'stream ?flow|reservoir (?:inflow|operation|optimization|scheduling)|'
+           r'hydropower|hydro wind|wind solar|hydro solar|hydro pv|virtual power plant|'
+           r'microgrid (?:re)?scheduling|coordinated dispatch|joint dispatch|storage dispatch|'
+           r'electricity arbitrage|market based|electricity carbon'):
+        return ''
+    if has(r'traction power supply|railway power conditioner'):
+        return '车辆充电与交通网络'
+    if has(r'optimal power flow|ac ?opf\b|dc ?opf\b'):
+        if has(r'chance constrain|stochastic|distributionally robust|uncertainty|'
+               r'probabilistic|marginal (?:price|emission)|dispatch|renewable curtailment'):
+            return ''
+        if has(r'bound tightening|interior point|hardware in the loop|multiple (?:local |ac |acopf |opf )*'
+               r'solutions|distributed ac|scalable solution|numerical (?:algorithm|method)|'
+               r'convergence|solver|newton raphson|computational acceleration'):
+            return '最优潮流数值算法'
+    if has(r'urban (?:stormwater|storm water|flood|inundation|drainage|pluvial)|'
+           r'compound flood.*(?:depth|inundation|points of interest)|storm sewer|urban waterlogging'):
+        return '城市雨洪与局地淹没风险'
+    if has(r'(?:power|distribution system|distribution network|service|load) restoration|'
+           r'restoration of (?:interconnected |integrated |active )?(?:distribution|electricity gas)|'
+           r'dynamic line rating|state of charge balancing|soc balancing|uninterruptible power|'
+           r'power control.*(?:dfig|wind turbine)|(?:pv|photovoltaic) supercapacitor.*stability|'
+           r'stability.*(?:pv|photovoltaic) supercapacitor|'
+           r'(?:predictive control|control algorithm|controller).*frequency regulation|'
+           r'frequency regulation.*(?:predictive control|control algorithm|controller)'):
+        return '电网故障恢复与设备控制'
+    if has(r'en route (?:ev |electric vehicle )?charging|'
+           r'pre paid (?:smart )?charging|(?:fast charging|charging) station (?:location|siting)|'
+           r'(?:location|planning|siting).*(?:fast |vehicle |ev )charging stations?|'
+           r'(?:power traffic|transportation) network.*(?:routing|behavioral preferences|user equilibrium)|'
+           r'(?:vehicle to grid|grid to vehicle|v2g\b).*review'):
+        return '车辆充电与交通网络'
+    if has(r'co scheduling|integrated energy system.*schedul|power hydrogen.*schedul|'
+           r'electricity hydrogen.*schedul|storage (?:optimization|sizing|planning)|'
+           r'(?:planning|sizing|optimization) of (?:hybrid )?energy storage'):
+        return ''
+    if has(r'(?:heterogeneous|alkaline|pem) electroly[sz]ers?|'
+           r'(?:electrolysis|electroly[sz]er).*waste heat|'
+           r'wind to hydrogen.*(?:review|component|pathway)|'
+           r'(?:soec|solid oxide electrolysis).*off grid.*hydrogen|'
+           r'liquid air energy storage.*fuel cell|green methanol|waste tire|'
+           r'hydrogen production.*(?:reactor|catalyst|electrochemistry)'):
+        return '制氢与工业工艺'
+    if has(r'electric heating.*(?:solar|photovoltaic)|incident irradiance.*(?:bifacial|arrays)|'
+           r'(?:pvt|photovoltaic thermal) collector|space based solar|wave energy system|'
+           r'coal fired.*(?:steam extraction|extraction steam)'):
+        return '光热设备与其他发电技术'
+    if has(r'msmes?\b|sector integrated models.*decarboni[sz]|'
+           r'quantum computing.*energy system planning|climate energy risks|'
+           r'(?:wind|photovoltaic|pv|solar) (?:power |energy |power generation |generation )?potential\b'):
+        return '长期资源潜力与宏观能源转型'
+    return ''
+
+
+
 def screen(title):
     t=norm(title)
     def has(pattern):
@@ -15,6 +83,10 @@ def screen(title):
             r'sandstone reservoir|oil reservoir|petroleum reservoir|pore network|salt precipitation|'
             r'reuse cent|computing power dispatch.*(?:corporate|esg)|corporate cost of debt'):
         return '非水库或电力调度研究'
+
+    adjacent = _adjacent_topic(t)
+    if adjacent:
+        return adjacent
 
     # Market participation, operational decisions and forecast targets take
     # precedence over equipment and other domain words in the same title.

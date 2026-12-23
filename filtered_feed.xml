@@ -62,14 +62,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226037308</guid>
     </item>
     <item>
-      <title>Renewable energy-supplemented framework for mitigating power supply interruption and carbon emission issues in MSMEs</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0360544226031014</link>
-      <description>Energy</description>
-      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
-      <dc:source>Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226031014</guid>
-    </item>
-    <item>
       <title>Global Sensitivity Analysis of an Hourly Unit Commitment Model for an Island Hybrid Renewable Energy System</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0360544226037254</link>
       <description>Energy</description>
@@ -102,14 +94,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036170</guid>
     </item>
     <item>
-      <title>Diversity-Aware Semi-Markov Multi-Agent Reinforcement Learning for En-Route EV Charging Scheduling in Large-Scale Power-Transportation Networks</title>
-      <link>https://doi.org/10.1109/tste.2026.3761694</link>
-      <description>IEEE Transactions on Sustainable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
-      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3761694</guid>
-    </item>
-    <item>
       <title>Frequency-Secure Capacity Planning of High-Renewable Isolated Polar Microgrids Using a Certified Multi-Timescale Second-Order Model</title>
       <link>https://doi.org/10.1109/tste.2026.3764121</link>
       <description>IEEE Transactions on Sustainable Energy</description>
@@ -134,28 +118,12 @@
       <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3762626</guid>
     </item>
     <item>
-      <title>Bound Tightening Method for Integer Variables of Legacy Control Devices for Multi-Period Optimal Power Flow in Radial Distribution Grids</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3761603</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3761603</guid>
-    </item>
-    <item>
       <title>Dispatch-Aware Deep Neural Network for Optimal Transmission Switching</title>
       <link>https://doi.org/10.1109/tpwrs.2026.3766524</link>
       <description>IEEE Transactions on Power Systems</description>
       <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
       <dc:source>IEEE Transactions on Power Systems</dc:source>
       <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766524</guid>
-    </item>
-    <item>
-      <title>Distributed AC Optimal Power Flow: A Scalable Solution for Large-Scale Problems</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3765716</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3765716</guid>
     </item>
     <item>
       <title>Low-Carbon Economic Operation of Power System Considering Regulation of Industrial Loads</title>
@@ -196,14 +164,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Journal of Cleaner Production</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0959652626026739</guid>
-    </item>
-    <item>
-      <title>Privacy-Preserving Coordination of Heterogeneous Electrolyzers: A Federated Reinforcement Learning Approach With Safety Guarantees</title>
-      <link>https://doi.org/10.1109/tste.2026.3711823</link>
-      <description>IEEE Transactions on Sustainable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3711823</guid>
     </item>
     <item>
       <title>Robust Coordinated Prescriptive Power System Dispatch: Bridging Adjustable Robust OPF and Multiple Probabilistic Predictions</title>
@@ -262,14 +222,6 @@
       <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3701037</guid>
     </item>
     <item>
-      <title>An Adaptive Graph Convolution-Based Bi-Level Planning Strategy for Urban Fast-Charging Stations in Electricity-Transportation Coupled Networks</title>
-      <link>https://doi.org/10.1109/tste.2026.3698130</link>
-      <description>IEEE Transactions on Sustainable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3698130</guid>
-    </item>
-    <item>
       <title>Multi-Source Coordinated Frequency Control of Grid-Connected Wind-Solar-Storage Power Station With Economic Improvement</title>
       <link>https://doi.org/10.1109/tste.2026.3695871</link>
       <description>IEEE Transactions on Sustainable Energy</description>
@@ -284,14 +236,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
       <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3695640</guid>
-    </item>
-    <item>
-      <title>Event-Driven Restoration of Interconnected Distribution Systems With R-SOPs Adapting to Continuous Disasters and Uncertainties</title>
-      <link>https://doi.org/10.1109/tste.2026.3694420</link>
-      <description>IEEE Transactions on Sustainable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3694420</guid>
     </item>
     <item>
       <title>Flexibilizing Grid-Connected Renewable Power to Ammonia Systems via a Novel Hydrogen Storage Design: Configuration and Operational Strategy</title>
@@ -348,14 +292,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
       <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3681486</guid>
-    </item>
-    <item>
-      <title>Coordinated Optimization of Coupled Power–Traffic Networks: A Hierarchical SUE Method Considering Behavioral Preferences and Uncertainty</title>
-      <link>https://doi.org/10.1109/tste.2026.3680330</link>
-      <description>IEEE Transactions on Sustainable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3680330</guid>
     </item>
     <item>
       <title>Coordinated Planning Strategy for Airborne Wind Energy in Ground-Based Power Grids</title>
@@ -444,14 +380,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
       <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3669605</guid>
-    </item>
-    <item>
-      <title>Lyapunov Compatibility-Based Adaptive Consensus Algorithm in PV-BESS Integrated Island DC Microgrids: A Dynamic State of Charge Balancing</title>
-      <link>https://doi.org/10.1109/tste.2026.3669896</link>
-      <description>IEEE Transactions on Sustainable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3669896</guid>
     </item>
     <item>
       <title>Unified Transmission-Distribution Coordination for Secure and Economical Frequency Support From Distributed Energy Resources</title>
@@ -566,14 +494,6 @@
       <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3706404</guid>
     </item>
     <item>
-      <title>Low-Complexity Interior Point Method for AC-OPF Using Search Direction Orthogonal Decomposition</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3705839</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3705839</guid>
-    </item>
-    <item>
       <title>Chance-Constrained DC Optimal Power Flow Using Constraint-Informed Statistical Estimation</title>
       <link>https://doi.org/10.1109/tpwrs.2026.3704056</link>
       <description>IEEE Transactions on Power Systems</description>
@@ -614,14 +534,6 @@
       <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3701994</guid>
     </item>
     <item>
-      <title>Coordinated Restoration of Integrated Electricity-Gas Systems With Frequency Stability Constraint Learning: A Multi-Stage Model With Exogenous-Endogenous Uncertainties</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3698935</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3698935</guid>
-    </item>
-    <item>
       <title>Approximating Dispatchable Regions in Three-Phase Radial Networks With Conditions for Exact SDP Relaxation</title>
       <link>https://doi.org/10.1109/tpwrs.2026.3697977</link>
       <description>IEEE Transactions on Power Systems</description>
@@ -638,14 +550,6 @@
       <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3697741</guid>
     </item>
     <item>
-      <title>Quantum Hardware-in-the-Loop for Optimal Power Flow in Renewable-Integrated Power Systems</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3696764</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3696764</guid>
-    </item>
-    <item>
       <title>Climate Risk-Averse Power System Planning Under Renewable Drought Events</title>
       <link>https://doi.org/10.1109/tpwrs.2026.3696698</link>
       <description>IEEE Transactions on Power Systems</description>
@@ -660,22 +564,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>IEEE Transactions on Power Systems</dc:source>
       <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3695710</guid>
-    </item>
-    <item>
-      <title>Projected Gradient System-Based Trust-Tech Method for Computing Multiple ACOPF Solutions: Theory and Deterministic Solution Methodology</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3691838</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3691838</guid>
-    </item>
-    <item>
-      <title>A Pseudo-Transient-Enhanced Trajectory-Unified Method for Deterministically Computing Multiple ACOPF Solutions: Methods and Computation</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3691801</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3691801</guid>
     </item>
     <item>
       <title>A Multi-Timescale Learn-to-Optimize Method for Unit Commitment With Renewable Power</title>
@@ -710,28 +598,12 @@
       <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3685128</guid>
     </item>
     <item>
-      <title>Multi-Fidelity Dynamic Line Rating Fusion for System Load Margin Enhancement With Large-Scale Offshore Wind Generations</title>
-      <link>https://doi.org/10.1109/tpwrs.2026.3685097</link>
-      <description>IEEE Transactions on Power Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>IEEE Transactions on Power Systems</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3685097</guid>
-    </item>
-    <item>
       <title>Dynamic conservatism based two-stage tri-level robust dispatch strategy considering EV user willingness</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0142061526007891</link>
       <description>International Journal of Electrical Power &amp;amp; Energy Systems</description>
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>International Journal of Electrical Power &amp; Energy Systems</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0142061526007891</guid>
-    </item>
-    <item>
-      <title>Networked traction power supply system: Optimal power flow dispatching via railway power conditioner clusters</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0142061526007908</link>
-      <description>International Journal of Electrical Power &amp;amp; Energy Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>International Journal of Electrical Power &amp; Energy Systems</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0142061526007908</guid>
     </item>
     <item>
       <title>Implementing general-order frequency dynamic response model and frequency excursion duration criterion in unit commitment problem</title>
@@ -804,14 +676,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>International Journal of Electrical Power &amp; Energy Systems</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S014206152600757X</guid>
-    </item>
-    <item>
-      <title>Superlinearly convergent distributed model predictive control for frequency regulation with energy storage systems</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0142061526007593</link>
-      <description>International Journal of Electrical Power &amp;amp; Energy Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>International Journal of Electrical Power &amp; Energy Systems</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0142061526007593</guid>
     </item>
     <item>
       <title>Data-driven bilevel mixed-integer optimization for spatiotemporal scheduling of mobile energy storage systems in distribution networks</title>
@@ -910,14 +774,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0142061526007271</guid>
     </item>
     <item>
-      <title>A multi-level robust power restoration method for flexible distribution systems based on distribution-microgrid coordination</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0142061526005417</link>
-      <description>International Journal of Electrical Power &amp;amp; Energy Systems</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>International Journal of Electrical Power &amp; Energy Systems</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0142061526005417</guid>
-    </item>
-    <item>
       <title>LLM reasoning-guided reinforcement learning for post-contingency dispatch with semantic operational rules</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0142061526006885</link>
       <description>International Journal of Electrical Power &amp;amp; Energy Systems</description>
@@ -974,28 +830,12 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011618</guid>
     </item>
     <item>
-      <title>Electric heating in hybrid concentrated solar power–photovoltaic systems</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0038092X26010492</link>
-      <description>Solar Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Solar Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26010492</guid>
-    </item>
-    <item>
       <title>Information theory reveals complementary regimes of hourly solar irradiance variability across tropical stations</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0038092X26011485</link>
       <description>Solar Energy</description>
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Solar Energy</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011485</guid>
-    </item>
-    <item>
-      <title>Detailed modeling of incident irradiance for multi-row bifacial photovoltaic arrays</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0038092X26011503</link>
-      <description>Solar Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Solar Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011503</guid>
     </item>
     <item>
       <title>Modeling long-term surface solar irradiance using high-resolution satellite cloud data</title>
@@ -1006,14 +846,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011497</guid>
     </item>
     <item>
-      <title>Reviewing sector-integrated models for European energy system decarbonization</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S1364032126011068</link>
-      <description>Renewable and Sustainable Energy Reviews</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable and Sustainable Energy Reviews</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1364032126011068</guid>
-    </item>
-    <item>
       <title>Spatio-temporal forecasting of wind and solar power ramp events: A critical review of definitions, information sources, models, evaluation and operational use</title>
       <link>https://www.sciencedirect.com/science/article/pii/S1364032126011202</link>
       <description>Renewable and Sustainable Energy Reviews</description>
@@ -1022,44 +854,12 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1364032126011202</guid>
     </item>
     <item>
-      <title>Offshore wind-to-hydrogen systems: A review of system-level integration, component requirements and development pathways</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S1364032126011123</link>
-      <description>Renewable and Sustainable Energy Reviews</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable and Sustainable Energy Reviews</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1364032126011123</guid>
-    </item>
-    <item>
       <title>Physics-informed and safe reinforcement learning for power and energy systems: A critical review</title>
       <link>https://www.sciencedirect.com/science/article/pii/S1364032126010907</link>
       <description>Renewable and Sustainable Energy Reviews</description>
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Renewable and Sustainable Energy Reviews</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1364032126010907</guid>
-    </item>
-    <item>
-      <title>From Nobel qubits to kilowatts: Quantum computing pathways for energy system planning</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S1364032126010245</link>
-      <description>Renewable and Sustainable Energy Reviews</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable and Sustainable Energy Reviews</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1364032126010245</guid>
-    </item>
-    <item>
-      <title>Mitigation methods for solar-power fluctuations in SOEC systems for off-grid green hydrogen production: a review</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S1364032126010348</link>
-      <description>Renewable and Sustainable Energy Reviews</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable and Sustainable Energy Reviews</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1364032126010348</guid>
-    </item>
-    <item>
-      <title>Bidirectional climate–energy risks in energy engineering systems: An international review of life-cycle impacts, cascading effects and resilience pathways</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S1364032126010701</link>
-      <description>Renewable and Sustainable Energy Reviews</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable and Sustainable Energy Reviews</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1364032126010701</guid>
     </item>
     <item>
       <title>Strategic bidding in electricity spot markets: Market rules, models, solution semantics, and validation</title>
@@ -1110,14 +910,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26059177</guid>
     </item>
     <item>
-      <title>Integration of Grid-to-Vehicle, Vehicle-to-Grid, and Vehicle-for-Grid charging in smart grids: A review with insights for Morocco</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S2352152X26059827</link>
-      <description>Journal of Energy Storage</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Journal of Energy Storage</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26059827</guid>
-    </item>
-    <item>
       <title>Resilience-oriented energy management of microgrids with degradation-aware energy storage under extreme events</title>
       <link>https://www.sciencedirect.com/science/article/pii/S2352152X26060147</link>
       <description>Journal of Energy Storage</description>
@@ -1140,14 +932,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Journal of Energy Storage</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26060640</guid>
-    </item>
-    <item>
-      <title>Distributed coordinated control for hybrid energy storage in electric vehicle integrated direct current microgrid super uninterruptible power system</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S2352152X26059815</link>
-      <description>Journal of Energy Storage</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Journal of Energy Storage</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26059815</guid>
     </item>
     <item>
       <title>Predictive scheduling of a photovoltaic-geothermal cascade energy system with virtual energy storage</title>
@@ -1198,14 +982,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26057658</guid>
     </item>
     <item>
-      <title>Optimal planning of off-grid renewable electric vehicle charging stations based on demand side management and smart charging</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S2352152X26054174</link>
-      <description>Journal of Energy Storage</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Journal of Energy Storage</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26054174</guid>
-    </item>
-    <item>
       <title>Distributionally robust optimization of capacity configuration in a hydro-thermal-photovoltaic-wind-pumped-storage power system considering optimal construction time sequence</title>
       <link>https://www.sciencedirect.com/science/article/pii/S2352152X26059864</link>
       <description>Journal of Energy Storage</description>
@@ -1214,28 +990,12 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26059864</guid>
     </item>
     <item>
-      <title>Channa Argus Optimizer-driven energy management and grid stability enhancement in PV-supercapacitor systems using domain-adaptive graph attention supervision</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S2352152X26059372</link>
-      <description>Journal of Energy Storage</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Journal of Energy Storage</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S2352152X26059372</guid>
-    </item>
-    <item>
       <title>RiverGraphNet: Physically informed graph-based routing of gridded runoff through directed river networks</title>
       <link>https://doi.org/10.5194/hess-30-7985-2026</link>
       <description>Hydrology and Earth System Sciences</description>
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Hydrology and Earth System Sciences</dc:source>
       <guid isPermaLink="false">https://doi.org/10.5194/hess-30-7985-2026</guid>
-    </item>
-    <item>
-      <title>Rating surfaces for quantifying compound flooding at points of interest</title>
-      <link>https://doi.org/10.5194/hess-30-7921-2026</link>
-      <description>Hydrology and Earth System Sciences</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Hydrology and Earth System Sciences</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.5194/hess-30-7921-2026</guid>
     </item>
     <item>
       <title>Hydrologic implications of light-absorbing particle deposition on snow in High Mountain Asia rivers</title>
@@ -1478,14 +1238,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0022169426020603</guid>
     </item>
     <item>
-      <title>Improving urban flood forecasting by assimilating multi-source observational precipitable water vapor data into rainstorm forecasting model</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0022169426020561</link>
-      <description>Journal of Hydrology</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Journal of Hydrology</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0022169426020561</guid>
-    </item>
-    <item>
       <title>Couple a watershed hydrological model with an evapotranspiration module based on solar-induced chlorophyll fluorescence</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0022169426020731</link>
       <description>Journal of Hydrology</description>
@@ -1540,14 +1292,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Water Resources Research</dc:source>
       <guid isPermaLink="false">https://doi.org/10.1029/2026WR044546</guid>
-    </item>
-    <item>
-      <title>Estimating Urban Stormwater Runoff Where Rainfall Observations Are Sparse: An Explainable Machine Learning Approach Using Cellular Network Signals</title>
-      <link>https://doi.org/10.1029/2026WR043487</link>
-      <description>Water Resources Research</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Water Resources Research</dc:source>
-      <guid isPermaLink="false">https://doi.org/10.1029/2026WR043487</guid>
     </item>
     <item>
       <title>DamSustain: A Flexible Framework for Large‐Scale Vector‐Based Modeling and Direct Reservoir Optimization</title>
@@ -1678,14 +1422,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926022294</guid>
     </item>
     <item>
-      <title>Differentiable model predictive control with learnable terminal costs for distribution system restoration</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306261926021471</link>
-      <description>Applied Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Applied Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926021471</guid>
-    </item>
-    <item>
       <title>Economic collaborative scheduling of distribution networks and industrial park microgrids considering voltage regulation: A risk-averse parallel distributed approach 1</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0306261926021616</link>
       <description>Applied Energy</description>
@@ -1724,14 +1460,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Applied Energy</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S030626192602204X</guid>
-    </item>
-    <item>
-      <title>How space-based solar power reshapes land-constrained renewable electricity systems</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306261926021896</link>
-      <description>Applied Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Applied Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926021896</guid>
     </item>
     <item>
       <title>Capacity planning and effective load carrying capability accreditation of renewable power-to-ammonia parks as virtual regulating resources</title>
@@ -1830,14 +1558,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926021483</guid>
     </item>
     <item>
-      <title>A capability-margin-aware power control method for DFIG-based wind farms with energy storage systems</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306261926021574</link>
-      <description>Applied Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Applied Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926021574</guid>
-    </item>
-    <item>
       <title>Electric e-hailing fleets for urban power shortage mitigation via edge-intelligence-enabled predictive dispatch</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0306261926021628</link>
       <description>Applied Energy</description>
@@ -1870,14 +1590,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226037072</guid>
     </item>
     <item>
-      <title>Enhancing the Flexibility of Ultra-Supercritical Coal-Fired Power Plants by Integrating Thermal Energy Storage with Steam Extraction</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0360544226036686</link>
-      <description>Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036686</guid>
-    </item>
-    <item>
       <title>A model predictive control framework based on water-level forecast reliability for water-efficient hydropower generation</title>
       <link>https://www.sciencedirect.com/science/article/pii/S036054422603519X</link>
       <description>Energy</description>
@@ -1892,14 +1604,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Energy</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226035243</guid>
-    </item>
-    <item>
-      <title>Hybrid Liquid Air Energy Storage Integrating Solid Oxide Fuel Cell for Sustainable Cooling, Heating, and Power Generation</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0360544226034456</link>
-      <description>Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226034456</guid>
     </item>
     <item>
       <title>Multi-Task Joint Source-Load-Price Forecasting and Coordinated Storage Optimization in Integrated Energy Systems Based on Data and Model Integration</title>
@@ -1932,22 +1636,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Energy</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036443</guid>
-    </item>
-    <item>
-      <title>Rolling Horizon MILP-based energy management system for pre-paid smart charging stations</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0360544226034997</link>
-      <description>Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226034997</guid>
-    </item>
-    <item>
-      <title>Offshore Wind-to-Green Methanol with Direct Air Capture: Hourly Optimization and Comparative Assessment for Offshore Wind Delivery</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0360544226036194</link>
-      <description>Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036194</guid>
     </item>
     <item>
       <title>Demand response allocation in battery swapping stations: A target-based distributionally robust optimization approach</title>
@@ -1998,14 +1686,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0196890426014937</guid>
     </item>
     <item>
-      <title>Integrating waste-tire synthetic diesel into hybrid renewable energy systems with battery–hydrogen storage</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S019689042601472X</link>
-      <description>Energy Conversion and Management</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Energy Conversion and Management</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S019689042601472X</guid>
-    </item>
-    <item>
       <title>Power-fade-aware deep reinforcement learning for second-life battery energy management</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0196890426014676</link>
       <description>Energy Conversion and Management</description>
@@ -2054,22 +1734,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0196890426013907</guid>
     </item>
     <item>
-      <title>Optimal operation of an off-grid offshore wind-powered centralized alkaline water electrolysis system with thermodynamically feasible waste heat recovery</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0196890426013944</link>
-      <description>Energy Conversion and Management</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Energy Conversion and Management</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0196890426013944</guid>
-    </item>
-    <item>
-      <title>Machine-learning prediction of the thermal and electrical power of a building water-based PVT collector using experimental field data</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0196890426013579</link>
-      <description>Energy Conversion and Management</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Energy Conversion and Management</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0196890426013579</guid>
-    </item>
-    <item>
       <title>Net-zero grid costs: Optimal day-ahead market bidding strategy for Energy Communities with demand response under forecast uncertainty</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0960148126016460</link>
       <description>Renewable Energy</description>
@@ -2108,14 +1772,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Renewable Energy</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0960148126016873</guid>
-    </item>
-    <item>
-      <title>Designing wave energy systems for offshore portfolios assessment</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0960148126016824</link>
-      <description>Renewable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0960148126016824</guid>
     </item>
     <item>
       <title>A Bi-level collaborative optimization framework for municipal centralized PV-ESS systems deployment and capacity configuration considering spatial heterogeneity</title>
@@ -2166,14 +1822,6 @@
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0960148126016642</guid>
     </item>
     <item>
-      <title>An apparent reversal of long-term wind power potential trend over the Tibetan Plateau and its implications for carbon mitigation</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0960148126016514</link>
-      <description>Renewable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0960148126016514</guid>
-    </item>
-    <item>
       <title>Flexible multi-product low-carbon dispatch of an SOEC-based integrated energy system through dynamic syngas composition regulation</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0960148126016459</link>
       <description>Renewable Energy</description>
@@ -2188,22 +1836,6 @@
       <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
       <dc:source>Renewable Energy</dc:source>
       <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0960148126016472</guid>
-    </item>
-    <item>
-      <title>Climate-driven reorganisation of photovoltaic power-generation potential across the Sahara–Sahel transition in Niger</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0960148126016496</link>
-      <description>Renewable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0960148126016496</guid>
-    </item>
-    <item>
-      <title>Urban expansion and climatic effects drive changes in rooftop photovoltaic generation potential across representative Chinese cities</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S096014812601623X</link>
-      <description>Renewable Energy</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:35 GMT</pubDate>
-      <dc:source>Renewable Energy</dc:source>
-      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S096014812601623X</guid>
     </item>
     <item>
       <title>Wind resource uncertainty and its propagation to energy and hydrogen production</title>
