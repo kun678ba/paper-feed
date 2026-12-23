@@ -10,6 +10,32 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_high_selectivity(self):
+        from topic_filter import screen
+        for title in [
+            'Electricity market bidding for an industrial park under PV uncertainty',
+            'Charging station location and demand response in electricity markets',
+            'Post-disaster power restoration using virtual power plant bidding',
+            'Electricity market participation of electric buses',
+            'Optimal bidding of energy communities in the day-ahead market',
+            'Offshore wind integration through hydrogen blending',
+            'Joint planning of renewable-rich power systems',
+            'Frequency control of a hybrid wind-solar-storage station',
+            'Satellite-based precipitation estimation over mountainous catchments',
+            'Multi-stage reserve dispatch using hazard scenarios',
+            'Impact of panel-level optimizers on forecasting performance of rooftop PV',
+        ]:
+            self.assertTrue(screen(title), title)
+        for title in [
+            'Optimal bidding of hydro-wind-solar systems in the day-ahead market',
+            'Electricity price forecasting with fossil fuel prices',
+            'Reservoir inflow forecasting using precipitation forecast products',
+            'Joint power dispatch of hydro-wind-solar systems under uncertainty',
+            'Hydropower scheduling with flood forecasting',
+            'Coordinated electricity and carbon markets for renewable energy',
+        ]:
+            self.assertFalse(screen(title), title)
+
     def test_focused_review(self):
         from topic_filter import screen
         for title in [
@@ -31,7 +57,6 @@ class Dedup(unittest.TestCase):
             self.assertTrue(screen(title), title)
         for title in [
             'Scheduling of cascade reservoirs with wind and solar power',
-            'Electricity market bidding for an industrial park under PV uncertainty',
             'Joint wind and solar power forecasting in a microgrid',
             'Runoff forecasting in mountain catchments',
             'Wind power trading under imbalance penalties',
@@ -55,12 +80,10 @@ class Dedup(unittest.TestCase):
         for title in [
             'Joint dispatch of hydropower and heterogeneous electrolyzers',
             'Frequency regulation market bidding with battery storage',
-            'Charging station location and demand response in electricity markets',
             'Day-ahead PV generation forecasting with bifacial arrays',
             'Wind power potential and electricity price forecasting',
             'Reservoir inflow prediction during urban floods',
             'Multi-stage dispatch of hydro-wind-solar integrated energy systems',
-            'Post-disaster power restoration using virtual power plant bidding',
         ]:
             self.assertFalse(screen(title), title)
 
@@ -85,7 +108,6 @@ class Dedup(unittest.TestCase):
             'Reservoir inflow prediction with soil moisture data',
             'Wind storage offering strategies in frequency regulation markets',
             'Hydro-wind-solar coordinated scheduling',
-            'Electricity market participation of electric buses',
         ]:
             self.assertFalse(screen(title), title)
 

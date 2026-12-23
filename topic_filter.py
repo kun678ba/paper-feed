@@ -163,9 +163,59 @@ def _focused_topic(t):
     return '未直接涉及水风光预测、调度或电力市场'
 
 
+def _high_selectivity(t):
+    """Sixth review: distinguish the actual decision or prediction target."""
+    def has(pattern):
+        return re.search(r'\b(?:' + pattern + r')', t) is not None
+
+    # Keep generation forecasts, reservoir operations and producer bids even
+    # when the surrounding application also has a peripheral topic.
+    if has(r'hydro wind|hydro solar|hydro pv|wind hydro|hydropower|cascade reservoirs?|'
+           r'reservoir.*(?:schedul|operat|rule curve|optimi|inflow)|'
+           r'(?:inflow|stream ?flow|run ?off|river discharge|water level) (?:forecast|predict)|'
+           r'(?:predict|forecast)\w* (?:of )?(?:\w+ ){0,3}(?:inflow|stream ?flow|run ?off)|'
+           r'(?:wind|solar|photovoltaic|pv|renewable) (?:power |generation |speed )?(?:forecast|predict|nowcast)|'
+           r'(?:forecast|predict)\w* (?:of )?(?:(?:short|long|term|hourly|daily|distributed|offshore) ){0,3}'
+           r'(?:wind|solar|photovoltaic|pv)\b|'
+           r'(?:wind|solar|photovoltaic|renewable) (?:power |energy |storage )?(?:bidding|trading|offering)|'
+           r'(?:electricity|power) price (?:forecast|predict)'):
+        return ''
+
+    if has(r'peer to peer|p2p trad|non wires alternative|local capacity market|reactive power|'
+           r'charging (?:point|station)|electric (?:bus|vehicle)|industrial (?:park|load)|'
+           r'production scheduling|energy communit|retail (?:electricity|power)|residential tariff|'
+           r'neighbou?rhood batter|community (?:batter|storage)|virtual power plant|'
+           r'post disaster restoration'):
+        return '用户侧与地方市场'
+    if has(r'hydrogen|power to gas|electroly[sz]|data cent|microgrid'):
+        return '制氢、数据中心与微网'
+    if has(r'hotspot identification|site selection|siting|economic potential|'
+           r'project investment|investment in (?:power|generation)|fossil fuel pric|'
+           r'capacity planning|system planning|joint planning|expansion planning|'
+           r'optimi[sz]\w* (?:the )?size|optimal sizing|onshore and offshore wind') and not has(
+            r'renewable drought|complementarity|low output event|scenario generation'):
+        return '长期投资与资源评估'
+    if has(r'frequency control|panel level optimi[sz]|spectral correction|'
+           r'power data correction|bottleneck (?:component|identification)|'
+           r'predispatch hazard|pollutant dispersion|air pollution|'
+           r'(?:sensitivity analysis|learn to optimi[sz]e|solver|acceleration).*unit commitment|'
+           r'unit commitment.*(?:sensitivity analysis|learn to optimi[sz]e|solver|acceleration)'):
+        return '设备与通用调度算法'
+    if has(r'power dispatch|reserve dispatch|economic dispatch') and not has(
+            r'wind|solar|photovoltaic|renewable|storage|market|forecast|probabilistic prediction|'
+            r'scenario generation|scenario reduction|hydro|interconnect'):
+        return '通用电网调度'
+    if has(r'(?:rainfall|precipitation) (?:forecast product|estimati)|'
+           r'(?:flash )?flood (?:simulation|prediction|forecast|mapping)|'
+           r'evapotranspiration (?:module|model)|earth observations?.*hydrolog|'
+           r'long term (?:surface )?solar irradiance'):
+        return '气象产品与局地灾害'
+    return ''
+
+
 def screen(title):
     t = norm(title)
-    return _prior_screen(t) or _focused_topic(t)
+    return _prior_screen(t) or _focused_topic(t) or _high_selectivity(t)
 
 
 def _prior_screen(t):
