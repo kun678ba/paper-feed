@@ -6,6 +6,142 @@
     <description>15 本期刊 · Paper-Feed</description>
     <language>en</language>
     <item>
+      <title>Supply-chain spillovers of carbon market regulation: Evidence from corporate cost of debt</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S014098832600664X</link>
+      <description>Energy Economics</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy Economics</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S014098832600664X</guid>
+    </item>
+    <item>
+      <title>Comparison of Two‐ and Three‐Dimensional Flow Simulations in Large‐Scale River and Flood Flows Using a Hybrid Two‐ and Three‐Dimensional Flow Model</title>
+      <link>https://doi.org/10.1029/2026WR043441</link>
+      <description>Water Resources Research</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Water Resources Research</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1029/2026WR043441</guid>
+    </item>
+    <item>
+      <title>PVStruct-mamba: A structure-aware mamba network for fine-grained rooftop photovoltaic panel segmentation from high-resolution remote sensing images</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S030626192602297X</link>
+      <description>Applied Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S030626192602297X</guid>
+    </item>
+    <item>
+      <title>Unlocking liquidity in cross-regional energy markets with an automated market maker-based exchange mechanism</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306261926022555</link>
+      <description>Applied Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926022555</guid>
+    </item>
+    <item>
+      <title>A data-driven phase-type structured Markov framework for power-market operating environment modeling with an application to energy storage systems</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306261926023123</link>
+      <description>Applied Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926023123</guid>
+    </item>
+    <item>
+      <title>ATLAS: Assessment of exTreme event impacts on LArge-scale power systems via Synthetic augmentation</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306261926022518</link>
+      <description>Applied Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926022518</guid>
+    </item>
+    <item>
+      <title>A Joint Bidding Model for Wind-Solar-Thermal-Storage Aggregator in Electricity-Carbon-Certificate Collaborative Market Under Renewable Power Output Uncertainty</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226036005</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036005</guid>
+    </item>
+    <item>
+      <title>ECTO: Exogenous-Conditioned Temporal Operator for ultra-short-term wind power forecasting</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226035759</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226035759</guid>
+    </item>
+    <item>
+      <title>Research on the Microscopic Pore Structure of Low-Permeability Sandstone Reservoir Based on Automatic Multifractal Methods</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226036650</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036650</guid>
+    </item>
+    <item>
+      <title>Distributionally Robust Optimization of Spatiotemporal Computing Flexibility and Electricity Systems Under Renewable Uncertainty</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226037308</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226037308</guid>
+    </item>
+    <item>
+      <title>Renewable energy-supplemented framework for mitigating power supply interruption and carbon emission issues in MSMEs</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226031014</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226031014</guid>
+    </item>
+    <item>
+      <title>Global Sensitivity Analysis of an Hourly Unit Commitment Model for an Island Hybrid Renewable Energy System</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226037254</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226037254</guid>
+    </item>
+    <item>
+      <title>Optimal Bidding Strategy in Oligopolistic Ancillary Service Markets: Managing Reactive Power Under Renewable Energy Uncertainty</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226035498</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226035498</guid>
+    </item>
+    <item>
+      <title>Efficiency and longevity-enhanced energy management of fuel cell electric vehicles with integrated temperature trajectory optimization of PEMFC system: A multi-agent reinforcement learning approach</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226036121</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036121</guid>
+    </item>
+    <item>
+      <title>Cross-Sectoral Energy Management of Multi-Carrier Renewable Hubs Through Peer-to-Peer Market Coordination Under Uncertainty with Coordinated Electrical and Thermal Storage</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226035103</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226035103</guid>
+    </item>
+    <item>
+      <title>Adaptive demand-driven energy management of PCM-integrated district heating systems: Operational flexibility and techno-economic assessment</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S036054422603625X</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S036054422603625X</guid>
+    </item>
+    <item>
+      <title>Learning dynamic and structured relations within heterogeneous NWP ensembles for day-ahead wind power forecasting</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226036170</link>
+      <description>Energy</description>
+      <pubDate>Wed, 23 Dec 2026 11:20:33 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036170</guid>
+    </item>
+    <item>
       <title>Diversity-Aware Semi-Markov Multi-Agent Reinforcement Learning for En-Route EV Charging Scheduling in Large-Scale Power-Transportation Networks</title>
       <link>https://doi.org/10.1109/tste.2026.3761694</link>
       <description>IEEE Transactions on Sustainable Energy</description>
