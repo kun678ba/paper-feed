@@ -10,6 +10,37 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_second_review(self):
+        from topic_filter import screen
+        for title in [
+            'Sandstone reservoir pore structure and control',
+            'Rooftop photovoltaic panel segmentation using imagery',
+            'Cross-regional computing power dispatching and corporate ESG',
+            'Carbon market regulation and corporate cost of debt',
+            'Wind farm frequency regulation using adaptive control',
+            'Frequency response prediction in large power systems',
+            'Rapid power flow calculation in distribution systems',
+            'Grid monitoring via robust state estimation',
+            'Pumped storage inlet flow separation prediction',
+            'Electric buses and their charging cost',
+            'Corrigendum to economic dispatch in power systems',
+        ]:
+            self.assertTrue(screen(title), title)
+        for title in [
+            'Day-ahead wind power forecasting under grid communication faults',
+            'Reservoir inflow prediction with soil moisture data',
+            'Load forecasting with state estimation',
+            'Frequency response constraints in stochastic unit commitment',
+            'Wind storage offering strategies in frequency regulation markets',
+            'Optimal power flow with renewable uncertainty',
+            'Hydro-wind-solar coordinated scheduling',
+            'Battery storage sizing for voltage support',
+            'Coordinated planning of grid-forming BESS for voltage support',
+            'Electricity market participation of electric buses',
+            'Microgrid energy scheduling with frequency control',
+        ]:
+            self.assertFalse(screen(title), title)
+
     def test_reviewed_topics(self):
         from topic_filter import screen
         for title in ['Photovoltaic module recycling pathways',
