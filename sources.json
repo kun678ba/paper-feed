@@ -1,0 +1,62 @@
+{
+  "0959-6526": [
+    "Journal of Cleaner Production",
+    "https://rss.sciencedirect.com/publication/science/09596526"
+  ],
+  "1949-3029": [
+    "IEEE Transactions on Sustainable Energy",
+    "https://api.openalex.org/works?filter=primary_location.source.issn:1949-3029,type:article&sort=publication_date:desc&per_page=100&select=doi,title,publication_date,primary_location,abstract_inverted_index"
+  ],
+  "0885-8950": [
+    "IEEE Transactions on Power Systems",
+    "https://api.openalex.org/works?filter=primary_location.source.issn:0885-8950,type:article&sort=publication_date:desc&per_page=100&select=doi,title,publication_date,primary_location,abstract_inverted_index"
+  ],
+  "0142-0615": [
+    "International Journal of Electrical Power & Energy Systems",
+    "https://rss.sciencedirect.com/publication/science/01420615"
+  ],
+  "0038-092X": [
+    "Solar Energy",
+    "https://rss.sciencedirect.com/publication/science/0038092X"
+  ],
+  "1364-0321": [
+    "Renewable and Sustainable Energy Reviews",
+    "https://rss.sciencedirect.com/publication/science/13640321"
+  ],
+  "2352-152X": [
+    "Journal of Energy Storage",
+    "https://rss.sciencedirect.com/publication/science/2352152X"
+  ],
+  "1027-5606": [
+    "Hydrology and Earth System Sciences",
+    "https://hess.copernicus.org/articles/xml/rss2_0.xml"
+  ],
+  "0140-9883": [
+    "Energy Economics",
+    "https://rss.sciencedirect.com/publication/science/01409883"
+  ],
+  "0022-1694": [
+    "Journal of Hydrology",
+    "https://rss.sciencedirect.com/publication/science/00221694"
+  ],
+  "0043-1397": [
+    "Water Resources Research",
+    "https://agupubs.onlinelibrary.wiley.com/feed/19447973/most-recent"
+  ],
+  "0306-2619": [
+    "Applied Energy",
+    "https://rss.sciencedirect.com/publication/science/03062619"
+  ],
+  "0360-5442": [
+    "Energy",
+    "https://rss.sciencedirect.com/publication/science/03605442"
+  ],
+  "0196-8904": [
+    "Energy Conversion and Management",
+    "https://rss.sciencedirect.com/publication/science/01968904"
+  ],
+  "0960-1481": [
+    "Renewable Energy",
+    "https://rss.sciencedirect.com/publication/science/09601481"
+  ]
+}

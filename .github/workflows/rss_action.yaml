@@ -1,85 +1,34 @@
-name: Auto RSS Fetch
-
+name: Paper Feed
 on:
   schedule:
-    - cron: '0 */6 * * *'  # 每6小时运行一次
-  workflow_dispatch:      # 允许手动触发
+    - cron: '23 0,8,16 * * *'
+  workflow_dispatch:
   push:
-    branches:
-      - main
-    paths:
-      - '.github/workflows/rss_action.yaml'  # 配置修复时自动执行一次验证
-
+    branches: [main]
+    paths: ['.github/workflows/rss_action.yaml', 'monitor.py', 'keywords.dat', 'sources.json']
+permissions:
+  contents: write
 concurrency:
-  group: paper-feed-${{ github.ref }}
+  group: paper-feed-main
   cancel-in-progress: false
-
 jobs:
-  build:
+  refresh:
     runs-on: ubuntu-24.04
-    env:
-      PYTHONDONTWRITEBYTECODE: '1'
-    
-    # 这一步非常重要：赋予脚本写入仓库的权限
-    permissions:
-      contents: write
-
+    timeout-minutes: 15
     steps:
-    - name: Checkout code
-      uses: actions/checkout@v6
-      with:
-        fetch-depth: 0
-
-    - name: Set up Python
-      uses: actions/setup-python@v6
-      with:
-        python-version: '3.11'
-
-    - name: Install dependencies
-      run: |
-        python -m pip install -r requirements.txt
-
-    - name: Run RSS Script
-      env: 
-        RSS_JOURNALS: ${{ secrets.RSS_JOURNALS }}
-        RSS_KEYWORDS: ${{ secrets.RSS_KEYWORDS }}
-      run: python get_RSS.py
-
-    - name: Publish RSS update
-      run: |
-        git config --global user.name 'github-actions[bot]'
-        git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-        if [ -f filtered_feed.xml ]; then git add filtered_feed.xml; fi
-        if git diff --cached --quiet; then
-          echo "No RSS changes to commit"
-        else
-          git commit -m "Auto-update RSS feed"
-          git -c rebase.autoStash=true pull --rebase origin ${{ github.ref_name }}
-          git push origin HEAD:${{ github.ref_name }}
-        fi
-
-    - name: Run AI Summary Script
-      env:
-        AI_SUMMARY_ENABLED: ${{ secrets.AI_SUMMARY_ENABLED }}
-        AI_API_CONFIG: ${{ secrets.AI_API_CONFIG }}
-        AI_SUMMARY_PROMPT: ${{ secrets.AI_SUMMARY_PROMPT }}
-        AI_SUMMARY_INTERVAL_HOURS: ${{ secrets.AI_SUMMARY_INTERVAL_HOURS }}
-        AI_SUMMARY_MAX_CANDIDATES: ${{ secrets.AI_SUMMARY_MAX_CANDIDATES }}
-        PAPER_FEED_PUBLIC_BASE_URL: ${{ vars.PAPER_FEED_PUBLIC_BASE_URL }}
-      run: python ai_summary.py
-
-    - name: Commit and Push changes
-      run: |
-        git config --global user.name 'github-actions[bot]'
-        git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-        if [ -f filtered_feed.xml ]; then git add filtered_feed.xml; fi
-        if [ -f ai_summary_feed.xml ]; then git add ai_summary_feed.xml; fi
-        if [ -f ai_summary.html ]; then git add ai_summary.html; fi
-        if [ -f ai_summary_state.json ]; then git add ai_summary_state.json; fi
-        if git diff --cached --quiet; then
-          echo "No changes to commit"
-        else
-          git commit -m "Auto-update AI summary"
-          git -c rebase.autoStash=true pull --rebase origin ${{ github.ref_name }}
-          git push origin HEAD:${{ github.ref_name }}
-        fi
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install feedparser==6.0.14 rfeed==1.1.1
+      - name: Fetch journals and select papers
+        run: python -u monitor.py
+      - name: Publish the curated RSS
+        run: |
+          git add -- filtered_feed.xml
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh curated journal feed'
+            git push origin HEAD:main
+          fi
