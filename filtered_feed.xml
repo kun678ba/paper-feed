@@ -6,6 +6,190 @@
     <description>15 本期刊 · Paper-Feed</description>
     <language>en</language>
     <item>
+      <title>Diversity-Aware Semi-Markov Multi-Agent Reinforcement Learning for En-Route EV Charging Scheduling in Large-Scale Power-Transportation Networks</title>
+      <link>https://doi.org/10.1109/tste.2026.3761694</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3761694</guid>
+    </item>
+    <item>
+      <title>Coordinated Converter-Side Damping Control for Torsional Suppression in Grid-Forming Type-IV Wind Turbines</title>
+      <link>https://doi.org/10.1109/tste.2026.3761403</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3761403</guid>
+    </item>
+    <item>
+      <title>Subsystem Active and Reactive Contribution Analysis for Small-Signal Stability of Multi-Converter Power Systems</title>
+      <link>https://doi.org/10.1109/tste.2026.3766985</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3766985</guid>
+    </item>
+    <item>
+      <title>Frequency-Secure Capacity Planning of High-Renewable Isolated Polar Microgrids Using a Certified Multi-Timescale Second-Order Model</title>
+      <link>https://doi.org/10.1109/tste.2026.3764121</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3764121</guid>
+    </item>
+    <item>
+      <title>A MIMO-IO-MFAC Individual Pitch Control Method for Load Mitigation of Floating Offshore Wind Turbines</title>
+      <link>https://doi.org/10.1109/tste.2026.3762669</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3762669</guid>
+    </item>
+    <item>
+      <title>A Fully Distributed Interior-Point Method with 1 Preconditioned Conjugate Gradient for Optimal Heat and Power Dispatch</title>
+      <link>https://doi.org/10.1109/tste.2026.3766749</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3766749</guid>
+    </item>
+    <item>
+      <title>Real-Time Aggregation of Cross-Node Virtual Power Plants for Dispatch: Reachability Recursion and Economic Characterization</title>
+      <link>https://doi.org/10.1109/tste.2026.3762626</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3762626</guid>
+    </item>
+    <item>
+      <title>Adaptive Generator Tripping Method Considering the Dynamic Kinetic Energy Margin of Wind Turbines for Wind Power-Integrated Power Systems</title>
+      <link>https://doi.org/10.1109/tste.2026.3762591</link>
+      <description>IEEE Transactions on Sustainable Energy</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Sustainable Energy</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tste.2026.3762591</guid>
+    </item>
+    <item>
+      <title>Headroom as a Grid Service in Software-Defined Power Grids: A Peak-to-Peak Control Design Approach</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3761397</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3761397</guid>
+    </item>
+    <item>
+      <title>A Generalized Framework for Analytical Modeling and Steady-State Short Circuit Analysis of Power Systems with Grid-Forming Converters</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3766983</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766983</guid>
+    </item>
+    <item>
+      <title>Bound Tightening Method for Integer Variables of Legacy Control Devices for Multi-Period Optimal Power Flow in Radial Distribution Grids</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3761603</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3761603</guid>
+    </item>
+    <item>
+      <title>Homotopy-Based Re-Initialization for Switched DAEs in Power System Transient Simulation</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3766215</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766215</guid>
+    </item>
+    <item>
+      <title>Dispatch-Aware Deep Neural Network for Optimal Transmission Switching</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3766524</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766524</guid>
+    </item>
+    <item>
+      <title>Distributed AC Optimal Power Flow: A Scalable Solution for Large-Scale Problems</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3765716</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3765716</guid>
+    </item>
+    <item>
+      <title>Low-Carbon Economic Operation of Power System Considering Regulation of Industrial Loads</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3761760</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3761760</guid>
+    </item>
+    <item>
+      <title>Risk-Adjusted Decision-Focused Scenario Reduction for Two-Stage Stochastic Unit Commitment</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3766211</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766211</guid>
+    </item>
+    <item>
+      <title>Toward Chance Constrained Deep Learning for Nonparametric Prediction Intervals in Renewable Power Systems</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3764731</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3764731</guid>
+    </item>
+    <item>
+      <title>A Hybrid Data–Knowledge Driven Linear Power Flow Framework for Three-Phase Multilevel Distribution Network Formulation</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3766436</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766436</guid>
+    </item>
+    <item>
+      <title>A Unified and Provable Framework for Detection and Identification of Structural Conforming Anomalies in Power System State Estimation</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3766893</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766893</guid>
+    </item>
+    <item>
+      <title>Communication Topology Optimization for Voltage-Unbalance Mitigation in Distribution Networks with Grid-Forming Converters</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3766643</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3766643</guid>
+    </item>
+    <item>
+      <title>Enhanced Local Capacity Market Design for Non-Wires Alternatives</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3762825</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3762825</guid>
+    </item>
+    <item>
+      <title>A Hybrid Preconditioner Design for the Biconjugate Gradient Stabilized Method in Solving Large-Scale Ill-Conditioned Power Flow Problems</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3764567</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3764567</guid>
+    </item>
+    <item>
+      <title>Machine Learning for Physical Simulation Challenge Results and Retrospective Analysis: Power Grid Use Case</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3762352</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:18 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3762352</guid>
+    </item>
+    <item>
       <title>Policy mobility and water-quality outcomes in transboundary payments for watershed ecosystem services: Evidence from the 2018 fiscal–institutional reconfiguration of China's Xin'an River program</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0959652626027745</link>
       <description>Journal of Cleaner Production</description>
