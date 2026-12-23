@@ -1,0 +1,75 @@
+import os
+import tempfile
+import unittest
+import xml.etree.ElementTree as ET
+from contextlib import redirect_stdout
+from io import StringIO
+from unittest.mock import patch
+from pathlib import Path
+import dedup
+
+
+class Dedup(unittest.TestCase):
+    def test_link_variants(self):
+        a = dedup.identifiers('Old', 'https://www.sciencedirect.com/science/article/pii/S0123456789012345')
+        b = dedup.identifiers('New', 'https://linkinghub.elsevier.com/retrieve/pii/S0123-4567(89)01234-5')
+        self.assertIn('pii:s0123456789012345',a & b)
+        self.assertTrue(dedup.identifiers('A','https://doi.org/10.1111%2FX?ref=old') &
+                        dedup.identifiers('B',doi='doi:10.1111/x'))
+        self.assertTrue(dedup.identifiers('Solar–wind <i>forecasting</i>') &
+                        dedup.identifiers('SOLAR wind forecasting!'))
+        self.assertFalse(dedup.identifiers('Solar wind forecasting I') &
+                         dedup.identifiers('Solar wind forecasting II'))
+
+    def test_incomplete_index_fails_closed(self):
+        with tempfile.TemporaryDirectory(dir=Path.cwd()) as td:
+            path=Path(td)/'published.sha256'
+            for value in ('', 'incomplete'):
+                path.write_text(value)
+                with self.assertRaises(ValueError):
+                    dedup.load_history(path)
+
+    def test_publication(self):
+        import monitor
+        olddir = Path.cwd()
+        with tempfile.TemporaryDirectory(dir=olddir) as td:
+            try:
+                os.chdir(td)
+                feed = ET.Element('rss',version='2.0')
+                ch = ET.SubElement(feed,'channel')
+                ET.SubElement(ch,'link').text = monitor.home
+                history = set()
+                for i in range(1000):
+                    el=ET.SubElement(ch,'item')
+                    url=f'https://doi.org/10.1000/{i}'
+                    for k,v in [('title',f'Forecast {i}'),('link',url),('guid',url),
+                                ('pubDate','Tue, 01 Jan 2019 00:00:00 GMT')]:
+                        ET.SubElement(el,k).text=v
+                    history.update(dedup.hashes(dedup.item_ids(el)))
+                ET.ElementTree(feed).write(monitor.output)
+                dedup.save_history(history)
+                rows=[('Revised paper','https://doi.org/10.1000/88',''),
+                      ('Forecast—99','https://example.org/another-link',''),
+                      ('Unseen paper','https://doi.org/10.2000/new','')]
+                def run():
+                    with patch.dict(os.environ,dict(GITHUB_STEP_SUMMARY='',PAPER_FIXTURES='')), \
+                            patch.object(monitor,'read_source',return_value=(rows,'test')), \
+                            patch.object(monitor,'matches',return_value=True),redirect_stdout(StringIO()):
+                        monitor.build()
+                run()
+                first=monitor.output.read_bytes()
+                articles=ET.fromstring(first).findall('channel/item')
+                self.assertEqual(len(articles),1000)
+                self.assertEqual(articles[0].findtext('title'),'Unseen paper')
+                self.assertFalse(any(x.findtext('title')=='Forecast 999' for x in articles))
+                self.assertEqual(dedup.load_history(), history|dedup.hashes(dedup.item_ids(articles[0])))
+                rows.extend([('Changed title','https://dx.doi.org/10.1000/999',''),
+                             ('Forecast 999','https://example.org/new-location','')])
+                run()
+                self.assertEqual(first,monitor.output.read_bytes())
+            finally:
+                os.chdir(olddir)
+
+
+if __name__=='__main__':
+    unittest.main()

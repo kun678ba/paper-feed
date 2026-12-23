@@ -5,6 +5,7 @@ from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime, parsedate_to_datetime
 import xml.etree.ElementTree as ET
 import feedparser
+import dedup
 from get_RSS import load_config, match_entry, remove_illegal_xml_chars, MAX_ITEMS
 
 home='https://github.com/kun678ba/paper-feed'
@@ -84,17 +85,13 @@ def build():
     ch=ET.SubElement(root,'channel')
     for k,v in [('title','水风光预测、调度与电力市场精选'),('link',home),('description','15 本期刊 · Paper-Feed'),('language','en')]:
         ET.SubElement(ch,k).text=v
-    ids=set();titles=set();items=[];miss=[];counts=[];added=0
-    def insert(el):
-        key=el.findtext('guid').casefold()
-        title=norm(el.findtext('title'))
-        if key in ids or title in titles:return False
-        ids.add(key);titles.add(title);items.append(el)
-        return True
-    if output.exists():
-        old=ET.parse(output).find('channel')
-        if old.findtext('link')!=home:raise ValueError('check feed ownership')
-        for x in old.findall('item'):insert(x)
+    history=dedup.load_history()
+    old=ET.parse(output).find('channel')
+    if old.findtext('link')!=home:raise ValueError('check feed ownership')
+    items=old.findall('item')
+    if not items or any(not dedup.hashes(dedup.item_ids(x)) <= history for x in items):
+        raise ValueError('RSS and publication history are inconsistent')
+    pending={}; seen=history.copy(); miss=[]; counts=[]
     now=format_datetime(datetime.now(timezone.utc),usegmt=True)
     for i,(name,u) in sources.items():
         rows,via=read_source(i,name,u)
@@ -108,27 +105,40 @@ def build():
                 continue
             if url.casefold() in links:continue
             links.add(url.casefold());selected+=1
+            keys=dedup.identifiers(title,url)
+            fingerprints=dedup.hashes(keys)
+            if not keys or seen.intersection(fingerprints):continue
             el=ET.Element('item')
             for k,v in [('title',title),('link',url),('description',html.escape(name)),('pubDate',now),(dc+'source',name)]:
                 ET.SubElement(el,k).text=v
             ET.SubElement(el,'guid',isPermaLink='false').text=url
-            if insert(el):added+=1
+            seen.update(fingerprints)
+            pending[el]=fingerprints
+            items.append(el)
         counts.append((name,via,valid,selected))
         print(i,via,valid,selected,flush=True)
         if not valid:print('::warning::No valid records for '+name)
     if not any(x[2] for x in counts):raise RuntimeError('All sources unavailable. Preserving feed.')
     if miss:Path(os.getenv('PAPER_FIXTURES'),'excluded.txt').write_text('\n'.join(miss),'utf8')
     items.sort(key=lambda x:parsedate_to_datetime(x.findtext('pubDate')),reverse=True)
-    ch.extend(items[:MAX_ITEMS])
+    visible=items[:MAX_ITEMS]
+    added=0
+    for el in visible:
+        if el in pending:
+            history.update(pending[el])
+            added+=1
+    ch.extend(visible)
     ET.indent(root)
     if not items:raise RuntimeError('No selected articles')
     data=ET.tostring(root,encoding='utf-8',xml_declaration=True)
     check=feedparser.parse(data)
     assert not check.bozo and len(check.entries)==min(len(items),MAX_ITEMS)
-    output.write_bytes(data)
+    if added:
+        output.write_bytes(data)
+        dedup.save_history(history)
     print('Added',added,'Total',len(check.entries))
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf8') as f:
-            print('新增',added,'篇，订阅内共',len(check.entries),'篇。来源记录可能重叠，最终按链接及题名去重。\n\n期刊 | 成功来源 | 读取 | 命中链接\n---|---|---:|---:',file=f)
+            print('新增',added,'篇，订阅内共',len(check.entries),'篇。已核对永久推送历史。\n\n期刊 | 成功来源 | 读取 | 命中链接\n---|---|---:|---:',file=f)
             for n,s,a,b in counts: print(n,s or '抓取失败',a,b,sep=' | ',file=f)
 if __name__=='__main__':build()

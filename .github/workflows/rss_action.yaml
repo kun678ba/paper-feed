@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/rss_action.yaml', 'monitor.py', 'keywords.dat', 'sources.json']
+    paths: ['.github/workflows/rss_action.yaml', 'monitor.py', 'dedup.py', 'keywords.dat', 'sources.json']
 permissions:
   contents: write
 concurrency:
@@ -13,6 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'kun678ba/paper-feed'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -23,11 +24,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install feedparser==6.0.14 rfeed==1.1.1
+      - run: python -m unittest -v test_dedup
       - name: Fetch journals and select papers
         run: python -u monitor.py
       - name: Publish the curated RSS
         run: |
-          git add -- filtered_feed.xml
+          git add -- filtered_feed.xml published.sha256
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh curated journal feed'
             git push origin HEAD:main
