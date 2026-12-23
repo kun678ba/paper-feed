@@ -1,7 +1,7 @@
 """Single curated feed for Paper-Feed. Run from the repository root."""
 import os, json, re, time, html, urllib.request, urllib.error, urllib.parse
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime, parsedate_to_datetime
 import xml.etree.ElementTree as ET
 import feedparser
@@ -27,7 +27,7 @@ def fetch(url):
     if host in blocked: raise ValueError('rate limit')
     req=urllib.request.Request(url,headers={'User-Agent':'Paper-Feed/1.0 (+'+home+')','Accept':'*/*'})
     try:
-        with urllib.request.urlopen(req,timeout=18) as r:return r.read(9000000)
+        with urllib.request.urlopen(req,timeout=45 if host=='api.crossref.org' else 18) as r:return r.read(9000000)
     except urllib.error.HTTPError as e:
         if e.code==429:blocked.add(host)
         raise
@@ -64,7 +64,8 @@ def read_source(i,name,url):
         return list(parse(i,name,url,(Path(cache)/(i+'.data')).read_bytes())),'sample'
     urls=[url]
     if 'openalex.org' in url:
-        urls.insert(0,'https://api.crossref.org/journals/'+i+'/works?filter=type:journal-article&sort=created&order=desc&rows=100&select=DOI,title,ISSN,abstract')
+        since=(datetime.now(timezone.utc)-timedelta(days=14)).date().isoformat()
+        urls.insert(0,f'https://api.crossref.org/journals/{i}/works?filter=from-created-date:{since},type:journal-article&rows=1000&select=DOI,title,ISSN,abstract,created')
     else:urls.append(alex(i))
     rows=[]; used=[]
     for u in urls:
