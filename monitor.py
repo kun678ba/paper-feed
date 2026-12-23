@@ -90,7 +90,10 @@ def build():
     old=ET.parse(output).find('channel')
     if old.findtext('link')!=home:raise ValueError('check feed ownership')
     items=old.findall('item')
-    if not items or any(not dedup.hashes(dedup.item_ids(x)) <= history for x in items):
+    # An archived feed can be empty. Its publication history is still required.
+    if not items and not (old.findtext('title') and old.findtext('description')):
+        raise ValueError('Incomplete RSS channel')
+    if any(not dedup.hashes(dedup.item_ids(x)) <= history for x in items):
         raise ValueError('RSS and publication history are inconsistent')
     pending={}; seen=history.copy(); miss=[]; counts=[]
     now=format_datetime(datetime.now(timezone.utc),usegmt=True)
@@ -130,7 +133,6 @@ def build():
             added+=1
     ch.extend(visible)
     ET.indent(root)
-    if not items:raise RuntimeError('No selected articles')
     data=ET.tostring(root,encoding='utf-8',xml_declaration=True)
     check=feedparser.parse(data)
     assert not check.bozo and len(check.entries)==min(len(items),MAX_ITEMS)

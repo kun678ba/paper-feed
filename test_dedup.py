@@ -163,6 +163,34 @@ class Dedup(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     dedup.load_history(path)
 
+    def test_empty_feed_after_archive(self):
+        import monitor
+        olddir = Path.cwd()
+        with tempfile.TemporaryDirectory(dir=olddir) as td:
+            try:
+                os.chdir(td)
+                raw = (f'<rss version="2.0"><channel><title>Feed</title><link>{monitor.home}</link>'
+                       '<description>Archive</description></channel></rss>').encode()
+                monitor.output.write_bytes(raw)
+                history = dedup.hashes(dedup.identifiers('Wind power forecast', 'https://doi.org/10.1000/1'))
+                dedup.save_history(history)
+                rows = [('Wind power forecast', 'https://example.org/moved', ''),
+                        ('Revised wind power forecast', 'https://doi.org/10.1000/1', '')]
+                with patch.dict(os.environ,dict(GITHUB_STEP_SUMMARY='',PAPER_FIXTURES='')), \
+                        patch.object(monitor,'read_source',return_value=(rows,'test')), \
+                        patch.object(monitor,'matches',return_value=True),redirect_stdout(StringIO()):
+                    monitor.build()
+                    self.assertEqual(monitor.output.read_bytes(),raw)
+                    self.assertEqual(dedup.load_history(),history)
+                    rows.append(('New wind power forecast','https://doi.org/10.1000/2',''))
+                    monitor.build()
+                    monitor.build()
+                    self.assertEqual([x.text for x in ET.parse(monitor.output).findall('channel/item/guid')],
+                                     ['https://doi.org/10.1000/2'])
+                    self.assertTrue(history <= dedup.load_history())
+            finally:
+                os.chdir(olddir)
+
     def test_publication(self):
         import monitor
         olddir = Path.cwd()
