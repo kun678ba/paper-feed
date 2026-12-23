@@ -6,6 +6,7 @@ from email.utils import format_datetime, parsedate_to_datetime
 import xml.etree.ElementTree as ET
 import feedparser
 import dedup
+from topic_filter import screen
 from get_RSS import load_config, match_entry, remove_illegal_xml_chars, MAX_ITEMS
 
 home='https://github.com/kun678ba/paper-feed'
@@ -100,7 +101,7 @@ def build():
             title=clean(title); summary=clean(summary)
             if not title or not url or not url.startswith('https://'):continue
             valid+=1
-            if not matches(title,summary):
+            if not matches(title,summary) or screen(title):
                 if os.getenv('PAPER_FIXTURES'):miss.append(i+' '+title)
                 continue
             if url.casefold() in links:continue

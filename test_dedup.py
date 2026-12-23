@@ -10,6 +10,21 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_reviewed_topics(self):
+        from topic_filter import screen
+        for title in ['Photovoltaic module recycling pathways',
+                      'Axial drivetrain load amplification in a wind turbine',
+                      'Nitrate removal from groundwater',
+                      'Small-signal stability of grid-forming converters',
+                      'Thermodynamic performance of a heat exchanger']:
+            self.assertTrue(screen(title), title)
+        for title in ['Forecasting wind and solar power ramp events',
+                      'Water-level forecast reliability for hydropower generation',
+                      'Optimal sizing of energy storage systems for grid-forming wind turbines',
+                      'Strategic bidding in electricity spot markets',
+                      'Microgrid rescheduling with grid-forming mobile storage dispatch']:
+            self.assertFalse(screen(title), title)
+
     def test_link_variants(self):
         a = dedup.identifiers('Old', 'https://www.sciencedirect.com/science/article/pii/S0123456789012345')
         b = dedup.identifiers('New', 'https://linkinghub.elsevier.com/retrieve/pii/S0123-4567(89)01234-5')
@@ -50,7 +65,8 @@ class Dedup(unittest.TestCase):
                     history.update(dedup.hashes(dedup.item_ids(el)))
                 ET.ElementTree(feed).write(monitor.output)
                 dedup.save_history(history)
-                rows=[('Revised paper','https://doi.org/10.1000/88',''),
+                rows=[('Photovoltaic module recycling pathways','https://example.org/recycling','solar power forecast'),
+                      ('Revised paper','https://doi.org/10.1000/88',''),
                       ('Forecast—99','https://example.org/another-link',''),
                       ('Unseen paper','https://doi.org/10.2000/new','')]
                 def run():
