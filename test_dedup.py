@@ -10,6 +10,29 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_storage_exclusion(self):
+        from topic_filter import screen
+        for title in [
+            'Optimal operation strategy for AA-CAES in joint energy and regulation markets',
+            'Market-based storage dispatch and capacity accreditation in electricity markets',
+            'Forecast-informed operation of pumped storage hydropower',
+            'Frequency regulation market bidding with battery storage',
+            'Wind storage offering strategies in frequency regulation markets',
+            'Joint bidding of wind-solar-thermal-storage aggregators',
+            'Optimal dispatch of hydro-wind-solar systems with BESS',
+            'Energy storage bidding with reservoir inflow forecasts',
+            'Electricity price forecasting for grid-scale batteries',
+            'Source-load-price forecasting and coordinated storage optimization in integrated energy systems',
+        ]:
+            self.assertTrue(screen(title), title)
+        for title in [
+            'Endogenous end-of-period storage decisions for 10-day reservoir drought operation under forecast uncertainty',
+            'Hydropower scheduling under reservoir storage constraints',
+            'Reservoir inflow forecasting with terrestrial water storage data',
+            'Wind and solar power forecasting for the day-ahead market',
+        ]:
+            self.assertFalse(screen(title), title)
+
     def test_high_selectivity(self):
         from topic_filter import screen
         for title in [
@@ -60,7 +83,6 @@ class Dedup(unittest.TestCase):
             'Joint wind and solar power forecasting in a microgrid',
             'Runoff forecasting in mountain catchments',
             'Wind power trading under imbalance penalties',
-            'Forecast-informed operation of pumped storage hydropower',
         ]:
             self.assertFalse(screen(title), title)
 
@@ -79,7 +101,6 @@ class Dedup(unittest.TestCase):
             self.assertTrue(screen(title), title)
         for title in [
             'Joint dispatch of hydropower and heterogeneous electrolyzers',
-            'Frequency regulation market bidding with battery storage',
             'Day-ahead PV generation forecasting with bifacial arrays',
             'Wind power potential and electricity price forecasting',
             'Reservoir inflow prediction during urban floods',
@@ -106,7 +127,6 @@ class Dedup(unittest.TestCase):
         for title in [
             'Day-ahead wind power forecasting under grid communication faults',
             'Reservoir inflow prediction with soil moisture data',
-            'Wind storage offering strategies in frequency regulation markets',
             'Hydro-wind-solar coordinated scheduling',
         ]:
             self.assertFalse(screen(title), title)

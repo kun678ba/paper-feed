@@ -213,8 +213,29 @@ def _high_selectivity(t):
     return ''
 
 
+def _energy_storage(t):
+    # Storage takes priority over market, forecasting and dispatch crossovers.
+    if re.search(r'\b(?:batter(?:y|ies)|bess(?:es)?|caes|aacaes|laes|phes|psh|pshps?|'
+                 r'pumped (?:hydro\w*|storage)|energy storages?|power storages?|'
+                 r'supercapacitors?|flywheels?)\b', t) or '储能' in t or '抽水蓄能' in t:
+        return True
+    # Water stored in conventional reservoirs is a hydrologic state.
+    t = re.sub(r'\b(?:reservoir|water|groundwater|snow|soil moisture|flood|'
+               r'end of (?:the )?period|terminal|initial|carryover|data|carbon) storage\b', '', t)
+    if re.search(r'\b(?:wind|solar|thermal|pv|photovoltaic|hydrogen|electricity|grid|'
+                 r'long duration|co located|standalone|shared|distributed) (?:and |plus )?storages?\b', t):
+        return True
+    if re.search(r'\b(?:reservoirs?|streamflow|runoff|inflows?|catchments?|watersheds?)\b', t):
+        return False
+    return bool(re.search(r'\bstorages?\b', t) and re.search(
+        r'\b(?:markets?|bidding|offering|dispatch|arbitrage|power|electricity|'
+        r'wind|solar|pv|photovoltaic|renewable|energy|grid|sizing|capacity)\b', t))
+
+
 def screen(title):
     t = norm(title)
+    if _energy_storage(t):
+        return '储能与抽水蓄能'
     return _prior_screen(t) or _focused_topic(t) or _high_selectivity(t)
 
 
