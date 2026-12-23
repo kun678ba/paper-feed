@@ -10,6 +10,35 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_focused_review(self):
+        from topic_filter import screen
+        for title in [
+            'Interior point solver for chance-constrained AC optimal power flow',
+            'Load forecasting with state estimation',
+            'Frequency response constraints in stochastic unit commitment',
+            'Optimal power flow with renewable uncertainty',
+            'Battery storage sizing for voltage support',
+            'Coordinated planning of grid-forming BESS for voltage support',
+            'Microgrid energy scheduling with frequency control',
+            'Optimal sizing of energy storage systems for grid-forming wind turbines',
+            'Microgrid rescheduling with grid-forming mobile storage dispatch',
+            'Optimal operation trajectory control of pumped storage',
+            'Coordinated dispatch of an industrial park under wind and photovoltaic uncertainty',
+            'Green hydrogen production scheduling in a chemical plant',
+            'Attribution of flood changes under climate change',
+            'Wind resource assessment for long-term investment',
+        ]:
+            self.assertTrue(screen(title), title)
+        for title in [
+            'Scheduling of cascade reservoirs with wind and solar power',
+            'Electricity market bidding for an industrial park under PV uncertainty',
+            'Joint wind and solar power forecasting in a microgrid',
+            'Runoff forecasting in mountain catchments',
+            'Wind power trading under imbalance penalties',
+            'Forecast-informed operation of pumped storage hydropower',
+        ]:
+            self.assertFalse(screen(title), title)
+
     def test_third_review(self):
         from topic_filter import screen
         for title in [
@@ -26,7 +55,6 @@ class Dedup(unittest.TestCase):
         for title in [
             'Joint dispatch of hydropower and heterogeneous electrolyzers',
             'Frequency regulation market bidding with battery storage',
-            'Interior point solver for chance-constrained AC optimal power flow',
             'Charging station location and demand response in electricity markets',
             'Day-ahead PV generation forecasting with bifacial arrays',
             'Wind power potential and electricity price forecasting',
@@ -55,15 +83,9 @@ class Dedup(unittest.TestCase):
         for title in [
             'Day-ahead wind power forecasting under grid communication faults',
             'Reservoir inflow prediction with soil moisture data',
-            'Load forecasting with state estimation',
-            'Frequency response constraints in stochastic unit commitment',
             'Wind storage offering strategies in frequency regulation markets',
-            'Optimal power flow with renewable uncertainty',
             'Hydro-wind-solar coordinated scheduling',
-            'Battery storage sizing for voltage support',
-            'Coordinated planning of grid-forming BESS for voltage support',
             'Electricity market participation of electric buses',
-            'Microgrid energy scheduling with frequency control',
         ]:
             self.assertFalse(screen(title), title)
 
@@ -77,9 +99,7 @@ class Dedup(unittest.TestCase):
             self.assertTrue(screen(title), title)
         for title in ['Forecasting wind and solar power ramp events',
                       'Water-level forecast reliability for hydropower generation',
-                      'Optimal sizing of energy storage systems for grid-forming wind turbines',
-                      'Strategic bidding in electricity spot markets',
-                      'Microgrid rescheduling with grid-forming mobile storage dispatch']:
+                      'Strategic bidding in electricity spot markets']:
             self.assertFalse(screen(title), title)
 
     def test_link_variants(self):
@@ -116,16 +136,16 @@ class Dedup(unittest.TestCase):
                 for i in range(monitor.MAX_ITEMS):
                     el=ET.SubElement(ch,'item')
                     url=f'https://doi.org/10.1000/{i}'
-                    for k,v in [('title',f'Forecast {i}'),('link',url),('guid',url),
+                    for k,v in [('title',f'Wind power forecast {i}'),('link',url),('guid',url),
                                 ('pubDate','Tue, 01 Jan 2019 00:00:00 GMT')]:
                         ET.SubElement(el,k).text=v
                     history.update(dedup.hashes(dedup.item_ids(el)))
                 ET.ElementTree(feed).write(monitor.output)
                 dedup.save_history(history)
                 rows=[('Photovoltaic module recycling pathways','https://example.org/recycling','solar power forecast'),
-                      ('Revised paper','https://doi.org/10.1000/88',''),
-                      ('Forecast—99','https://example.org/another-link',''),
-                      ('Unseen paper','https://doi.org/10.2000/new','')]
+                      ('Revised wind power forecast','https://doi.org/10.1000/88',''),
+                      ('Wind power forecast—99','https://example.org/another-link',''),
+                      ('Unseen wind power forecast','https://doi.org/10.2000/new','')]
                 def run():
                     with patch.dict(os.environ,dict(GITHUB_STEP_SUMMARY='',PAPER_FIXTURES='')), \
                             patch.object(monitor,'read_source',return_value=(rows,'test')), \
@@ -135,11 +155,11 @@ class Dedup(unittest.TestCase):
                 first=monitor.output.read_bytes()
                 articles=ET.fromstring(first).findall('channel/item')
                 self.assertEqual(len(articles),monitor.MAX_ITEMS)
-                self.assertEqual(articles[0].findtext('title'),'Unseen paper')
-                self.assertFalse(any(x.findtext('title')==f'Forecast {oldest}' for x in articles))
+                self.assertEqual(articles[0].findtext('title'),'Unseen wind power forecast')
+                self.assertFalse(any(x.findtext('title')==f'Wind power forecast {oldest}' for x in articles))
                 self.assertEqual(dedup.load_history(), history|dedup.hashes(dedup.item_ids(articles[0])))
-                rows.extend([('Changed title',f'https://dx.doi.org/10.1000/{oldest}',''),
-                             (f'Forecast {oldest}','https://example.org/new-location','')])
+                rows.extend([('Changed wind power forecast',f'https://dx.doi.org/10.1000/{oldest}',''),
+                             (f'Wind power forecast {oldest}','https://example.org/new-location','')])
                 run()
                 self.assertEqual(first,monitor.output.read_bytes())
             finally:

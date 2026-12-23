@@ -72,8 +72,103 @@ def _adjacent_topic(t):
 
 
 
+def _focused_topic(t):
+    """Fifth review. Require a direct research task after the broad keyword pass."""
+    def has(pattern):
+        return re.search(r'\b(?:' + pattern + r')', t) is not None
+
+    # Explicit transactions and price signals take priority over end-use words.
+    if has(r'bidding|market clearing|multi block bids|offering strateg|market participation|'
+           r'electricity markets?|power markets?|energy markets?|capacity market|spot market|'
+           r'day ahead market|intraday market|ancillary service|regulation market|flexibility market|'
+           r'energy trading|electricity trad|power trad|energy exchange|electricity spot|'
+           r'peer to peer market|market design|market coupling|power exchange market|'
+           r'electricity auction|electricity forward|electricity future|power contracts?|'
+           r'bilateral contract|power purchase|contract.*settlement|multi market|'
+           r'electricity pric|power pric|price forecast|locational marginal pric|tariff|'
+           r'electricity carbon|electricity and carbon|cost compensation|direct renewable electricity supply'):
+        if not has(r'energy market resilience|energy market.*uncertainty shock'):
+            return ''
+
+    # Protect the forecast target, even if equipment or end users also appear.
+    if has(r'wind|solar|photovoltaic|pv\b|irradiance|renewable|multi energy complementary') and has(
+            r'forecasting (?:of )?(?:\w+ ){0,3}(?:wind|solar|pv\b|photovoltaic|renewable)|'
+            r'(?:wind|solar|pv|photovoltaic|renewable|power|generation|speed|direction|output|'
+            r'irradiance|ramp events?) (?:forecast|predict|nowcast|probabilistic learning)|'
+            r'prediction interval|scenario generation|ramp events? (?:prediction|forecast)|'
+            r'(?:wind|solar|photovoltaic|pv|renewable) (?:power|generation|output|speed|energy)'
+            r'(?: \w+){0,5} (?:forecast|predict|nowcast)|'
+            r'wind speed scenario|uncertainty quantification in (?:wind|solar|pv)|'
+            r'source load price forecast'):
+        return ''
+    if has(r'source load price forecast|wind.*reserve risk|reserve risk.*wind|'
+           r'forecast.*(?:storage|dispatch|flexible energy)|(?:storage|dispatch).*forecast|'
+           r'pv observability|power data correction.*photovoltaic|solar irradiance.*satellite'):
+        return ''
+
+    if has(r'run ?off|stream ?flow|river (?:flow|discharge)|inflow|water level|flood|'
+           r'precipitation|rainfall|hydrolog|catchment|watershed|reservoir') and has(
+            r'forecast|nowcast|predict|early warning|run ?off.*routing|routing.*run ?off|'
+            r'(?:hydrolog\w*|watershed|catchment) (?:foundation |process\w* |conceptual )?model|'
+            r'catchment hydrological process|precipitation estimation|flash flood simulation|'
+            r'reservoir.*(?:operat|optimi|schedul|rule curve|water allocat)|'
+            r'(?:operat|optimi|schedul|water allocat).*reservoir'):
+        return ''
+    if has(r'hydropower|hydro electric|pumped (?:hydro|storage)|cascade reservoirs?') and has(
+            r'dispatch|schedul|generation|forecast|representat|joint operat|reservoir|'
+            r'operation (?:rule|strateg|optimi)|optimal operation(?! trajectory)|water value|'
+            r'hydrothermal|complementar|coordinated operation|peak shaving|electricity arbitrage'):
+        return ''
+
+    # Joint generation and renewable integration. Avoid matching a park or
+    # industrial load merely because its electricity supply includes wind/PV.
+    if has(r'industrial park|industrial loads?|flexible loads?|charging stations?') and has(
+            r'under (?:wind|solar|pv|photovoltaic|renewable).*uncertaint'):
+        return '用户侧与配网用能'
+    if has(r'hydro (?:wind|solar|pv|photovoltaic|thermal)|wind hydro|hydrothermal|'
+           r'wind (?:and )?(?:solar|pv|photovoltaic)|(?:solar|photovoltaic|pv) (?:and )?wind|'
+           r'wind storage|renewable drought|renewable energy risk|low output event|'
+           r'wind farm cut out|renewable energy consumption|surplus wind|wind integration|'
+           r'wind power uncertainty|renewable energy bases|renewable rich power system|'
+           r'(?:onshore|offshore).*and (?:onshore|offshore) wind'):
+        return ''
+    if has(r'wind|solar|photovoltaic|pv\b|renewable') and has(
+            r'joint dispatch|co dispatch|generation schedul|power schedul|curtailment|'
+            r'unit commitment|scenario reduction|complementarity|power ramp|'
+            r'(?:dispatch|scheduling|operation|bids?) (?:of |for )?(?:a |an |the )?'
+            r'(?:(?:offshore|onshore|hybrid|utility scale|large scale) )?(?:wind|solar|photovoltaic|pv|renewable)\b'
+            r'(?! (?:hydrogen|geothermal|ammonia|heat|thermal|buildings?))|'
+            r'(?:power plant|wind farm|solar farm).*(?:schedul|dispatch|optimal operation)'):
+        return ''
+
+    # Exclude peripheral applications before accepting generic dispatch terms.
+    if has(r'frequency|voltage|stability|security space|control of|trajectory control|'
+           r'cascading failure|fault|post contingency|restoration|extreme event|'
+           r'operating envelope|dispatchable region|transmission switching|optimal power flow'):
+        return '设备控制与电网安全'
+    if has(r'hydrogen|ammonia|electrolyzer|heat and power|biogas|syngas|chemical|'
+           r'multi energy|multi vector|geothermal|biomass|solid oxide'):
+        return '工业工艺与多能系统'
+    if has(r'electric vehicle|ev\b|charging station|swapping station|e hailing|microgrid|'
+           r'building|residential|park\b|community|industrial|computing|data cent|mobile energy storage|'
+           r'heat pump|power transportation|aluminum|distribution (?:network|energy system)'):
+        return '用户侧与配网用能'
+    if has(r'capacity expansion|planning|sizing|capacity configuration|compressed air|second life|'
+           r'investment|techno economic|pumped thermal|tidal|coal fired|reliability assessment'):
+        return '设备评估与扩建规划'
+    if has(r'virtual power plant|reserve dispatch|power system dispatch|dispatch of power system|'
+           r'power dispatch|dispatch for regionally interconnected power|'
+           r'scenario reduction.*(?:dispatch|unit commitment|power system)'):
+        return ''
+    return '未直接涉及水风光预测、调度或电力市场'
+
+
 def screen(title):
-    t=norm(title)
+    t = norm(title)
+    return _prior_screen(t) or _focused_topic(t)
+
+
+def _prior_screen(t):
     def has(pattern):
         return re.search(r'\b(?:'+pattern+r')',t) is not None
     # Journal notices and homonyms that can bypass broad keyword matches.
