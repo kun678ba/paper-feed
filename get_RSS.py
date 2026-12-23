@@ -25,7 +25,7 @@ class DcSource(Serializable):
 
 # --- 配置区域 ---
 OUTPUT_FILE = "filtered_feed.xml"
-MAX_ITEMS = 1000
+MAX_ITEMS = 10_000
 # ----------------
 
 def load_config(filename, env_var_name=None):

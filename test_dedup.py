@@ -39,7 +39,9 @@ class Dedup(unittest.TestCase):
                 ch = ET.SubElement(feed,'channel')
                 ET.SubElement(ch,'link').text = monitor.home
                 history = set()
-                for i in range(1000):
+                self.assertEqual(monitor.MAX_ITEMS, 10_000)
+                oldest = monitor.MAX_ITEMS - 1
+                for i in range(monitor.MAX_ITEMS):
                     el=ET.SubElement(ch,'item')
                     url=f'https://doi.org/10.1000/{i}'
                     for k,v in [('title',f'Forecast {i}'),('link',url),('guid',url),
@@ -59,12 +61,12 @@ class Dedup(unittest.TestCase):
                 run()
                 first=monitor.output.read_bytes()
                 articles=ET.fromstring(first).findall('channel/item')
-                self.assertEqual(len(articles),1000)
+                self.assertEqual(len(articles),monitor.MAX_ITEMS)
                 self.assertEqual(articles[0].findtext('title'),'Unseen paper')
-                self.assertFalse(any(x.findtext('title')=='Forecast 999' for x in articles))
+                self.assertFalse(any(x.findtext('title')==f'Forecast {oldest}' for x in articles))
                 self.assertEqual(dedup.load_history(), history|dedup.hashes(dedup.item_ids(articles[0])))
-                rows.extend([('Changed title','https://dx.doi.org/10.1000/999',''),
-                             ('Forecast 999','https://example.org/new-location','')])
+                rows.extend([('Changed title',f'https://dx.doi.org/10.1000/{oldest}',''),
+                             (f'Forecast {oldest}','https://example.org/new-location','')])
                 run()
                 self.assertEqual(first,monitor.output.read_bytes())
             finally:
