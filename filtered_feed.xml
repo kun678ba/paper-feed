@@ -5,5 +5,13 @@
     <link>https://github.com/kun678ba/paper-feed</link>
     <description>15 本期刊 · Paper-Feed</description>
     <language>en</language>
+    <item>
+      <title>Assessing NWP physics parameterization combinations for improved photovoltaic energy forecasting</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0038092X26012028</link>
+      <description>Solar Energy</description>
+      <pubDate>Mon, 28 Dec 2026 15:02:00 GMT</pubDate>
+      <dc:source>Solar Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26012028</guid>
+    </item>
   </channel>
 </rss>
