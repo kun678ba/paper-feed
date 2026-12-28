@@ -1,7 +1,7 @@
 name: Paper Feed
 on:
   schedule:
-    - cron: '23 0,8,16 * * *'
+    - cron: '5 1,9,17 * * *'
   workflow_dispatch:
   push:
     branches: [main]
