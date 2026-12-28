@@ -239,7 +239,10 @@ def electricity_carbon(title):
     def has(pattern):
         return re.search(r'\b(?:' + pattern + r')\b', t) is not None
 
-    if not has(r'carbon|co2|co 2|emissions?|ghg|ets|cap and trade|allowance banking'):
+    # Match both US/UK spellings and hyphenated or joined low-carbon forms.
+    if not has(r'carbon|decarboni[sz]\w*|de carboni[sz]\w*|(?:low|zero|non)carbon|'
+               r'co2|co 2|emissions?|ghg|greenhouse gas(?:es)?|net zero|'
+               r'ets|cap and trade|allowance banking'):
         return False
     if _energy_storage(t) or re.match(
             r'^(?:\d{4} )?(?:index ieee|corrigendum|erratum|retract\w*|correction|author correction)\b', t):
@@ -260,7 +263,14 @@ def electricity_carbon(title):
            r'nodal electricity prices?|generation scheduling'):
         return True
 
-    power = has(r'electricity|electric power|power (?:carbon|and carbon|systems?|grids?|networks?|markets?|'
+    # Power and emissions are sufficient, even without market or dispatch terms.
+    if has(r'(?:low carbon|carbon aware|carbon constrained|emissions? constrained) dispatch|'
+           r'carbon emissions? flows?|green certificates?|renewable (?:energy |electricity )certificates?|'
+           r'electrical (?:grids?|networks?|systems?)|grid mix|grid connected renewables|'
+           r'power (?:mix|fleet|utilities|transmission|distribution)|electric utilities|'
+           r'wind energy|solar electricity|renewable electricity|coal fired generation'):
+        return True
+    return has(r'electricity|electric power|power (?:carbon|and carbon|systems?|grids?|networks?|markets?|'
                 r'sectors?|industr\w*|generat\w*|plants?|stations?|companies|producers?|'
                 r'dispatch|schedul\w*|trad\w*|exchanges?|prices?|pricing|pools?|supply)|'
                 r'grid (?:carbon|emissions?|operation\w*|dispatch)|electric grids?|'
@@ -268,21 +278,6 @@ def electricity_carbon(title):
                 r'green power|renewables|wind solar|wind and solar|pv generation|'
                 r'hydropower|hydroelectric\w*|wind (?:farms?|power|generation)|'
                 r'solar (?:power|generation)|photovoltaic\w*|renewable (?:power|energy|generation|generators?)')
-    if not power:
-        return False
-    return has(r'markets?|clearing|coupl\w*|trad\w*|auctions?|bidding|settlement|'
-               r'prices?|pricing|cost pass through|pass through|shadow (?:costs?|values?)|'
-               r'green certificates?|renewable (?:energy |electricity )?certificates?|'
-               r'allowances?|quotas?|permits?|allocation|banking|carryover|compliance|'
-               r'cap and trade|ets|carbon taxes?|emissions? (?:caps?|limits?|budgets?)|'
-               r'carbon (?:caps?|limits?|budgets?)|constrain\w*|dispatch\w*|schedul\w*|'
-               r'operations?|curtailment|integration|accommodation|day ahead|'
-               r'marginal (?:carbon |co2 |ghg )?emissions?|carbon (?:emissions? )?flows?|'
-               r'(?:carbon|co2|ghg) emissions? (?:from|of|in) (?:the )?(?:electricity|power generation|power grids?)|'
-               r'(?:carbon|co2|emissions?) (?:accounting|tracing|tracking|intensit\w*|factors?|'
-               r'footprints?|measurement|estimation|quantification|attribution)|'
-               r'(?:accounting|tracing|tracking|measuring|estimating|quantifying) (?:\w+ ){0,4}'
-               r'(?:carbon|co2|emissions?)|grid carbon|carbon reduction|emissions? reduction')
 
 
 def screen(title):

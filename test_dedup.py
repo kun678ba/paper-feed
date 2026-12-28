@@ -10,6 +10,36 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_broader_carbon_route(self):
+        from monitor import is_selected
+        from topic_filter import electricity_carbon
+        for title in [
+            'Decarbonization Effect of Interregional Green Power Transaction: Analysis Based on the Market Equilibrium Model',
+            'Decarbonisation of the electricity sector',
+            'Electricity-carbon coordination',
+            'Heatwave effects on emissions in interconnected power systems',
+            'Low-carbon dispatch',
+            'Emission-constrained dispatch',
+            'Net-zero electricity',
+            'Greenhouse gas mitigation in the power sector',
+            'Interactions between carbon trading and green certificates',
+        ]:
+            with self.subTest(title=title):
+                self.assertTrue(electricity_carbon(title))
+                self.assertTrue(is_selected(title, ''))
+        for title in [
+            'Decarbonization of steel production using renewable electricity',
+            'Stock portfolios and carbon markets in the electricity sector',
+            'Battery storage for power sector decarbonisation',
+            'Pumped storage hydropower for a net zero power system',
+            'Industrial decarbonization with hydrogen',
+            'Carbon flows in wetland ecosystems',
+            'Power system reliability',
+            'Carbon price dynamics',
+        ]:
+            with self.subTest(title=title):
+                self.assertFalse(electricity_carbon(title))
+
     def test_electricity_carbon(self):
         from monitor import is_selected
         from topic_filter import electricity_carbon
