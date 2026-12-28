@@ -232,6 +232,59 @@ def _energy_storage(t):
         r'wind|solar|pv|photovoltaic|renewable|energy|grid|sizing|capacity)\b', t))
 
 
+def electricity_carbon(title):
+    """Additional title-only route. Never widen the original keyword list."""
+    t = norm(title)
+
+    def has(pattern):
+        return re.search(r'\b(?:' + pattern + r')\b', t) is not None
+
+    if not has(r'carbon|co2|co 2|emissions?|ghg|ets|cap and trade|allowance banking'):
+        return False
+    if _energy_storage(t) or re.match(
+            r'^(?:\d{4} )?(?:index ieee|corrigendum|erratum|retract\w*|correction|author correction)\b', t):
+        return False
+    # Keep adjacent end uses, industrial processes and financial assets out of this route.
+    if has(r'hydrogen|electroly[sz]\w*|ammonia|microgrids?|virtual power plants?|'
+           r'industrial loads?|parks?|electric vehicles?|charging stations?|industrial parks?|buildings?|data cent\w*|'
+           r'gasification|methanol|steel production|industrial processes|cement|combustion|'
+           r'carbon nanotubes?|carbon fibers?|carbon materials?|carbon capture|'
+           r'co2 capture|carbon sequestration|ccus|ccs|thermodynamic\w*|'
+           r'life cycle|esg|corporate|stocks?|equities|green bonds?|carbon assets?|'
+           r'portfolio\w*|green finance|carbon finance|financial markets?'):
+        return False
+
+    # Some tasks already identify the power sector without naming a technology.
+    if has(r'unit commitment|scuc|economic dispatch|emissions? dispatch|'
+           r'optimal power flow|[ad]copf|opf|locational marginal (?:prices?|pricing|emissions?)|'
+           r'nodal electricity prices?|generation scheduling'):
+        return True
+
+    power = has(r'electricity|electric power|power (?:carbon|and carbon|systems?|grids?|networks?|markets?|'
+                r'sectors?|industr\w*|generat\w*|plants?|stations?|companies|producers?|'
+                r'dispatch|schedul\w*|trad\w*|exchanges?|prices?|pricing|pools?|supply)|'
+                r'grid (?:carbon|emissions?|operation\w*|dispatch)|electric grids?|'
+                r'generating (?:units?|companies)|generation companies|gencos?|power generators?|'
+                r'green power|renewables|wind solar|wind and solar|pv generation|'
+                r'hydropower|hydroelectric\w*|wind (?:farms?|power|generation)|'
+                r'solar (?:power|generation)|photovoltaic\w*|renewable (?:power|energy|generation|generators?)')
+    if not power:
+        return False
+    return has(r'markets?|clearing|coupl\w*|trad\w*|auctions?|bidding|settlement|'
+               r'prices?|pricing|cost pass through|pass through|shadow (?:costs?|values?)|'
+               r'green certificates?|renewable (?:energy |electricity )?certificates?|'
+               r'allowances?|quotas?|permits?|allocation|banking|carryover|compliance|'
+               r'cap and trade|ets|carbon taxes?|emissions? (?:caps?|limits?|budgets?)|'
+               r'carbon (?:caps?|limits?|budgets?)|constrain\w*|dispatch\w*|schedul\w*|'
+               r'operations?|curtailment|integration|accommodation|day ahead|'
+               r'marginal (?:carbon |co2 |ghg )?emissions?|carbon (?:emissions? )?flows?|'
+               r'(?:carbon|co2|ghg) emissions? (?:from|of|in) (?:the )?(?:electricity|power generation|power grids?)|'
+               r'(?:carbon|co2|emissions?) (?:accounting|tracing|tracking|intensit\w*|factors?|'
+               r'footprints?|measurement|estimation|quantification|attribution)|'
+               r'(?:accounting|tracing|tracking|measuring|estimating|quantifying) (?:\w+ ){0,4}'
+               r'(?:carbon|co2|emissions?)|grid carbon|carbon reduction|emissions? reduction')
+
+
 def screen(title):
     t = norm(title)
     if _energy_storage(t):

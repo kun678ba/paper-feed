@@ -10,6 +10,46 @@ import dedup
 
 
 class Dedup(unittest.TestCase):
+    def test_electricity_carbon(self):
+        from monitor import is_selected
+        from topic_filter import electricity_carbon
+        for title in [
+            'Joint clearing of electricity and carbon markets',
+            'Carbon constrained unit commitment',
+            'Economic dispatch under carbon emission constraints',
+            'Carbon allowance allocation for power generation companies',
+            'Allowance banking and compliance for power producers in the EU ETS',
+            'Bidding of hydropower producers in emissions trading',
+            'Carbon cost pass-through to wholesale electricity prices',
+            'Carbon emission flow in power networks',
+            'Marginal carbon emissions in power systems',
+            'Locational marginal emissions in ACOPF',
+            'CO₂ intensity of electricity generation',
+            'Carbon accounting for thermal power plants',
+            'Electricity, carbon and green certificate market equilibrium',
+            'Wind curtailment under carbon caps in power systems',
+        ]:
+            with self.subTest(title=title):
+                self.assertTrue(electricity_carbon(title))
+                self.assertTrue(is_selected(title, ''))
+        for title in [
+            'Carbon price forecasting in the EU ETS',
+            'Financial markets and carbon assets',
+            'National carbon emission budgets and economic growth',
+            'ESG and corporate carbon accounting',
+            'Carbon capture for thermal power plants',
+            'Carbon accounting for steel production',
+            'Low carbon unit commitment with battery storage',
+            'Carbon allowance trading with pumped storage hydropower',
+            'Low carbon scheduling of power-hydrogen integrated energy systems',
+            'Corrigendum: Carbon emission flow in power networks',
+            'Waste gasification under electricity, CO2 and methanol price uncertainty',
+            'Carbon dioxide power cycles for industrial heat recovery',
+        ]:
+            with self.subTest(title=title):
+                self.assertFalse(electricity_carbon(title))
+                self.assertFalse(is_selected(title, 'electricity and carbon markets'))
+
     def test_storage_exclusion(self):
         from topic_filter import screen
         for title in [

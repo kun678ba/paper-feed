@@ -6,7 +6,7 @@ from email.utils import format_datetime, parsedate_to_datetime
 import xml.etree.ElementTree as ET
 import feedparser
 import dedup
-from topic_filter import screen
+from topic_filter import electricity_carbon, screen
 from get_RSS import load_config, match_entry, remove_illegal_xml_chars, MAX_ITEMS
 
 home='https://github.com/kun678ba/paper-feed'
@@ -24,6 +24,10 @@ def matches(title,summary):
     words=norm(title+' '+summary)
     return match_entry({'title':words,'summary':''},queries) or bool(re.search(
         r'\b(?:pv|bess|vpps?|uhvdc|hvdc|lmp|p2p trading|agc|wpps?|res integration|cvar|opfs?|vreg|v2g|tso|discos?|scuc|sc ed)\b',words))
+
+def is_selected(title, summary):
+    return (matches(title, summary) and not screen(title)) or electricity_carbon(title)
+
 def fetch(url):
     host=urllib.parse.urlsplit(url).hostname
     if host in blocked: raise ValueError('rate limit')
@@ -84,7 +88,7 @@ def build():
     if len(sources)!=15 or not queries:raise RuntimeError('check configuration')
     root=ET.Element('rss',version='2.0')
     ch=ET.SubElement(root,'channel')
-    for k,v in [('title','水风光预测、调度与电力市场精选'),('link',home),('description','15 本期刊 · Paper-Feed'),('language','en')]:
+    for k,v in [('title','水风光预测、调度、电力市场与电碳协同精选'),('link',home),('description','15 本期刊 · Paper-Feed'),('language','en')]:
         ET.SubElement(ch,k).text=v
     history=dedup.load_history()
     old=ET.parse(output).find('channel')
@@ -104,7 +108,7 @@ def build():
             title=clean(title); summary=clean(summary)
             if not title or not url or not url.startswith('https://'):continue
             valid+=1
-            if not matches(title,summary) or screen(title):
+            if not is_selected(title, summary):
                 if os.getenv('PAPER_FIXTURES'):miss.append(i+' '+title)
                 continue
             if url.casefold() in links:continue
