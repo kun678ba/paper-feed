@@ -6,6 +6,86 @@
     <description>15 本期刊 · Paper-Feed</description>
     <language>en</language>
     <item>
+      <title>An Efficient GPU-Accelerated Dual Halpern Algorithm for Large-Scale Security Constrained Economic Dispatch of Renewable Power Systems</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3749158</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3749158</guid>
+    </item>
+    <item>
+      <title>Deep Learning-Accelerated Shapley Value for Fair Allocation in Power Systems: The Case of Carbon Emission Responsibility</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3748050</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3748050</guid>
+    </item>
+    <item>
+      <title>Matrix-Recursive Synergistic Power-Carbon Flow Tracing via Holomorphic Embedding</title>
+      <link>https://doi.org/10.1109/tpwrs.2026.3745733</link>
+      <description>IEEE Transactions on Power Systems</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>IEEE Transactions on Power Systems</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1109/tpwrs.2026.3745733</guid>
+    </item>
+    <item>
+      <title>Physics-inspired hybrid deep learning model for ultra-short-term direct normal irradiance forecasting using ground-based cloud images</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0038092X26011989</link>
+      <description>Solar Energy</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>Solar Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011989</guid>
+    </item>
+    <item>
+      <title>SHARP-G: A global segment-wise heterogeneous-source adaptive radiation post-processing network for day-ahead solar irradiance forecasting</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S136403212601138X</link>
+      <description>Renewable and Sustainable Energy Reviews</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>Renewable and Sustainable Energy Reviews</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S136403212601138X</guid>
+    </item>
+    <item>
+      <title>Two-step lumped modelling framework for hydrodynamic characterisation and operational forecasting of an underground flooded mine: Application to the Gardanne lignite mine</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0022169426021608</link>
+      <description>Journal of Hydrology</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>Journal of Hydrology</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0022169426021608</guid>
+    </item>
+    <item>
+      <title>Calibration, Regionalization, and Locally‐Informed Selection of Hydrological Model Parameters Using AI‐Based Large‐Sample Emulators</title>
+      <link>https://doi.org/10.1029/2026WR043568</link>
+      <description>Water Resources Research</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>Water Resources Research</dc:source>
+      <guid isPermaLink="false">https://doi.org/10.1029/2026WR043568</guid>
+    </item>
+    <item>
+      <title>A discrete probabilistic framework for short-term solar irradiance forecasting</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306261926023548</link>
+      <description>Applied Energy</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926023548</guid>
+    </item>
+    <item>
+      <title>Endogenous decarbonization of load aggregators in multi-market systems: a bi-level decision framework with TCN-TD3</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306261926023329</link>
+      <description>Applied Energy</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926023329</guid>
+    </item>
+    <item>
+      <title>A Robustness-Oriented Multi-Criteria Design Optimization Framework for Hybrid Renewable Energy Systems in Off-Grid Net-Zero Energy Houses</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S036054422603731X</link>
+      <description>Energy</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:01 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S036054422603731X</guid>
+    </item>
+    <item>
       <title>Suspended sediment transport and deposition in three large cascade reservoir systems</title>
       <link>https://www.sciencedirect.com/science/article/pii/S0022169426021475</link>
       <description>Journal of Hydrology</description>
