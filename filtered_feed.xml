@@ -6,6 +6,78 @@
     <description>15 本期刊 · Paper-Feed</description>
     <language>en</language>
     <item>
+      <title>Power output prediction of dual-axis solar tracking systems using NARX neural networks</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0038092X26011977</link>
+      <description>Solar Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Solar Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011977</guid>
+    </item>
+    <item>
+      <title>Machine learning-based 6-hour photovoltaic power forecasting framework using spatial GK2A effective cloud fraction</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0038092X26011874</link>
+      <description>Solar Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Solar Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011874</guid>
+    </item>
+    <item>
+      <title>A discrete-continuous mixture formulation for diffusion-based probabilistic forecasting of photovoltaic power</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0038092X26011606</link>
+      <description>Solar Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Solar Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0038092X26011606</guid>
+    </item>
+    <item>
+      <title>A water–sediment cascading forecasting framework synergistically driven by runoff constraints and process structure information: application to sediment concentration forecasting in the middle Yellow River</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0022169426022109</link>
+      <description>Journal of Hydrology</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Journal of Hydrology</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0022169426022109</guid>
+    </item>
+    <item>
+      <title>PEPGM: A collaborative physics-enhanced and physics-guided method for wind power forecasting</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306261926023330</link>
+      <description>Applied Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926023330</guid>
+    </item>
+    <item>
+      <title>Wind power probabilistic forecasting based on quantile regression temporal convolutional network with self-attention and drift detection and adaptation</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306261926022464</link>
+      <description>Applied Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Applied Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0306261926022464</guid>
+    </item>
+    <item>
+      <title>Reserve-Efficient Photovoltaic Power Forecasting Under Evolving Weather Regimes: A Physics-Constrained Learning Framework with Regime-Conditioned Uncertainty Calibration</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226036017</link>
+      <description>Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226036017</guid>
+    </item>
+    <item>
+      <title>Microwave Thermal Stimulation of Coalbed Methane Reservoirs Modelled Using Vector-Basis Prediction of Reservoir-Scale Fracture Parameters</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0360544226035553</link>
+      <description>Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0360544226035553</guid>
+    </item>
+    <item>
+      <title>Simultaneous point and sharp interval solar forecasting via barrier-enforced multi-objective optimization</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0960148126017301</link>
+      <description>Renewable Energy</description>
+      <pubDate>Fri, 01 Jan 2027 17:11:32 GMT</pubDate>
+      <dc:source>Renewable Energy</dc:source>
+      <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0960148126017301</guid>
+    </item>
+    <item>
       <title>An Efficient GPU-Accelerated Dual Halpern Algorithm for Large-Scale Security Constrained Economic Dispatch of Renewable Power Systems</title>
       <link>https://doi.org/10.1109/tpwrs.2026.3749158</link>
       <description>IEEE Transactions on Power Systems</description>
